@@ -136,7 +136,11 @@
       "dev/workflows/maintain-specification-consistency.md": "framework",
       "dev/workflows/README.md": "mixed",
       "dev/workflows/review-context-health.md": "project",
-      "dev/workflows/update-agentic-context.md": "framework"
+      "dev/workflows/update-agentic-context.md": "framework",
+      "dev/architecture/fg-project-role.md": "project",
+      "dev/features/project-context-participation.md": "project",
+      "dev/checkpoints/current/supported-r-qualification.md": "project",
+      "dev/features/supported-r-and-security-maintenance.md": "project"
     }
   }
 }

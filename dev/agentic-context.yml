@@ -9,25 +9,25 @@
   ],
   "seeded_files": {
     "AGENTS.md": "507aed9f60a7c33eb37bb20a769ebc85",
-    "dev/README.md": "89dd0c1c9cc6174ba5a1cffb181c787c",
     "dev/architecture/README.md": "d22b689aceaf336f91ddcaf40404a49b",
-    "dev/checkpoints/README.md": "d3a5294e7fedba883495bb4b67943649",
     "dev/checkpoints/archive/README.md": "b626a3cc03d0f2a84b4a12545d5098d1",
     "dev/checkpoints/current/README.md": "2cae930916651828f78f4088c07b8334",
+    "dev/checkpoints/README.md": "d3a5294e7fedba883495bb4b67943649",
     "dev/checkpoints/template.md": "cd9ccc5aa6eb2d2a08da00bcdcc86085",
     "dev/decisions/README.md": "ded71cc9bea6a3cd63881a32bea9b468",
     "dev/decisions/template.md": "e2b57524161cfdb0bc5f5faecd6edf05",
     "dev/features/README.md": "d262ed75b2da18d8900eb6d90583607d",
     "dev/goals/README.md": "914c6afe0d0fa1ce0bb77ba415eb04d4",
-    "dev/governance/README.md": "e43b50e3b9cccd1f6b8e6d5fdb936d31",
     "dev/governance/artifact-lifecycle.md": "6b96cc193dd84b9ee078db4e0614defb",
-    "dev/schemas/README.md": "32a6caaa70f750106ea346602a74b16f",
+    "dev/governance/README.md": "e43b50e3b9cccd1f6b8e6d5fdb936d31",
+    "dev/README.md": "89dd0c1c9cc6174ba5a1cffb181c787c",
     "dev/schemas/checkpoint.md": "566fa6dd3f28b8670ee9d93e21cf3e4b",
+    "dev/schemas/README.md": "32a6caaa70f750106ea346602a74b16f",
     "dev/scripts/README.md": "6a10aba037e840f29e87af615ec5a91f",
-    "dev/workflows/README.md": "c5119339763c531eb0995280dd08d80c",
     "dev/workflows/complete-development-task.md": "0dbe324059fbd24b98c8d5271b92d34b",
     "dev/workflows/conversational-onboarding.md": "5d7ceea5baa10eff3de697d323e17c19",
     "dev/workflows/maintain-specification-consistency.md": "28d9f56d2b510190b0ad5c7996cd2435",
+    "dev/workflows/README.md": "c5119339763c531eb0995280dd08d80c",
     "dev/workflows/update-agentic-context.md": "4ebb084a5e857b3c4bcf1d9d53861782"
   },
   "target_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
@@ -38,16 +38,7 @@
       "baseline_repository": "FG-architecture",
       "baseline_text_sha256": "5bcc90d23c4a8bbd957bef01f99fc0436aae3bc81abeda2a0e3a90c9f7cc7cb6",
       "disposition": "local_variation",
-      "reason": "Reconcile current documentation-first guidance with independent member authority, standard-tool preference, evidence/privacy and explicit release/commit boundaries; preserve organization purpose.",
-      "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
-    },
-    "dev/README.md": {
-      "origin": "recorded_seed",
-      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
-      "baseline_repository": "FG-architecture",
-      "baseline_text_sha256": "04bc6ab07dff59818106f8fbc62ba9815bf5dc7b9d44fc02ba31a3ebc44667c5",
-      "disposition": "local_variation",
-      "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
+      "reason": "Owner-authorized eleven-repository adoption: retain all local rules and reconcile explicit organization routing, standard-tool preference, native consistency and book policy.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
     },
     "dev/architecture/README.md": {
@@ -55,15 +46,6 @@
       "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
       "baseline_repository": "FG-architecture",
       "baseline_text_sha256": "6f1faf8cd7097ad90d27c571b7e6595e35e495928d921671719e35ec4ae36d48",
-      "disposition": "local_variation",
-      "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
-      "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
-    },
-    "dev/checkpoints/README.md": {
-      "origin": "recorded_seed",
-      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
-      "baseline_repository": "FG-architecture",
-      "baseline_text_sha256": "fbd090545a830179b65920fbadcca7089fba76c83e2e2b11e281dedb21aeb8f8",
       "disposition": "local_variation",
       "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
@@ -82,6 +64,15 @@
       "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
       "baseline_repository": "FG-architecture",
       "baseline_text_sha256": "634933d09af77df68fe09a07bb40dec1c4e8b2e7478da67c79edeb2185ab53c2",
+      "disposition": "local_variation",
+      "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
+      "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/checkpoints/README.md": {
+      "origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
+      "baseline_repository": "FG-architecture",
+      "baseline_text_sha256": "fbd090545a830179b65920fbadcca7089fba76c83e2e2b11e281dedb21aeb8f8",
       "disposition": "local_variation",
       "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
@@ -123,10 +114,19 @@
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
     },
     "dev/goals/README.md": {
-      "origin": "recorded_seed",
+      "origin": "framework_seed",
       "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
       "baseline_repository": "FG-architecture",
       "baseline_text_sha256": "4a09797bdbc14cd5153ae5a9c244e783df47103a31b46bf30413347bea5c8a57",
+      "disposition": "local_variation",
+      "reason": "Preserve maintained purpose and expose the current local owner plus conditional shared-context route.",
+      "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/governance/artifact-lifecycle.md": {
+      "origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
+      "baseline_repository": "FG-architecture",
+      "baseline_text_sha256": "67f449cdc70bdd6b43f3eee92307542f5136efadb4311ce96dc223a364274c4b",
       "disposition": "local_variation",
       "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
@@ -140,20 +140,11 @@
       "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
     },
-    "dev/governance/artifact-lifecycle.md": {
+    "dev/README.md": {
       "origin": "recorded_seed",
       "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
       "baseline_repository": "FG-architecture",
-      "baseline_text_sha256": "67f449cdc70bdd6b43f3eee92307542f5136efadb4311ce96dc223a364274c4b",
-      "disposition": "local_variation",
-      "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
-      "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
-    },
-    "dev/schemas/README.md": {
-      "origin": "recorded_seed",
-      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
-      "baseline_repository": "FG-architecture",
-      "baseline_text_sha256": "33326fd7019c645dd55c1ae57a1925b5463a8350267f3e1c1f8ddb4e56657962",
+      "baseline_text_sha256": "04bc6ab07dff59818106f8fbc62ba9815bf5dc7b9d44fc02ba31a3ebc44667c5",
       "disposition": "local_variation",
       "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
@@ -167,20 +158,20 @@
       "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
     },
+    "dev/schemas/README.md": {
+      "origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
+      "baseline_repository": "FG-architecture",
+      "baseline_text_sha256": "33326fd7019c645dd55c1ae57a1925b5463a8350267f3e1c1f8ddb4e56657962",
+      "disposition": "local_variation",
+      "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
+      "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
     "dev/scripts/README.md": {
       "origin": "recorded_seed",
       "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
       "baseline_repository": "FG-architecture",
       "baseline_text_sha256": "29f7a7c304bf6373abdbadca1cc2994ce99d9a0236b4d565158504bd08db3799",
-      "disposition": "local_variation",
-      "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
-      "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
-    },
-    "dev/workflows/README.md": {
-      "origin": "recorded_seed",
-      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
-      "baseline_repository": "FG-architecture",
-      "baseline_text_sha256": "3c0a1dcf3276d985a034511f35f3c1121c3aa762fbe0d5623838deed5f8c6ea8",
       "disposition": "local_variation",
       "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
@@ -191,7 +182,7 @@
       "baseline_repository": "FG-architecture",
       "baseline_text_sha256": "e38e9b4153786881c3302590637731b89db58ebe40024fe60d76c7403cceab27",
       "disposition": "local_variation",
-      "reason": "Reconcile current documentation-first guidance with independent member authority, standard-tool preference, evidence/privacy and explicit release/commit boundaries; preserve organization purpose.",
+      "reason": "Owner-authorized eleven-repository adoption: retain all local rules and reconcile explicit organization routing, standard-tool preference, native consistency and book policy.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
     },
     "dev/workflows/conversational-onboarding.md": {
@@ -210,6 +201,15 @@
       "baseline_text_sha256": "13f0b8fe4e4306adc29f2fea9cfb87b4822275589c1c40e4387862ce8efda3db",
       "disposition": "adopted",
       "reason": "A newly introduced seed path is absent locally.",
+      "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/README.md": {
+      "origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de",
+      "baseline_repository": "FG-architecture",
+      "baseline_text_sha256": "3c0a1dcf3276d985a034511f35f3c1121c3aa762fbe0d5623838deed5f8c6ea8",
+      "disposition": "local_variation",
+      "reason": "Reviewed against the current base guidance: preserve richer organization-specific roles, schemas, lifecycle rules and indexes; new requirements/consistency routes are reconciled in AGENTS and completion.",
       "considered_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
     },
     "dev/workflows/update-agentic-context.md": {

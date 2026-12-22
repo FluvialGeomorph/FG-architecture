@@ -16,10 +16,12 @@ own release/deployment authority; data folders and benchmark outputs are not
 repositories. Generic reproducibleai tooling supports development separately.
 Catalog inclusion does not declare runtime compatibility or scaffold adoption.
 
-For human review, use the locally built [specification book](docs/spec/index.html).
-Its [configuration and build procedure](spec-book/README.md) render the maintained
+For human developer review, build the specification book locally at
+`dev-spec/index.html`. Its [configuration and build procedure](spec-book/README.md) render the maintained
 source documents with navigation, source provenance and an artifact finder.
-The Markdown sources remain authoritative; a local build is not publication.
+The Markdown sources remain authoritative; developer-only output is ignored and
+is not a public documentation site. The [project-wide agreement](dev/features/project-context-participation.md)
+defines the package-site and developer-only boundaries across all eleven repositories.
 
 For the current terrain/reporting and open-source migration work, start with
 [the project-level orientation](dev/architecture/system-overview.md#open-source-migration-why-the-pieces-fit-together).

@@ -1,5 +1,11 @@
 # Cross-repository features
 
+- [Supported R and proactive security maintenance](supported-r-and-security-maintenance.md):
+  current maintained runtimes, applicable all-repository test evidence and a scoped hardening evaluation.
+
+- [Project-wide context participation and specification books](project-context-participation.md):
+  accepted eleven-repository routing, native scaffold adoption and reading/publication boundaries.
+
 This directory owns durable design documentation for a cohesive capability narrower than the whole system that spans repository boundaries, schemas, or workflows. Put organization-level behavior, participating owners, contracts, and verification strategy here; do not duplicate member implementation detail, whole-system architecture, or transient plans. Update it when the cross-repository capability design changes. Participating maintainers approve it; member repositories remain authoritative for implementation. ADRs record choices and schemas define exact contracts.
 
 - [Early-workflow toolbox design charrette](toolbox-redesign-charrette.md):

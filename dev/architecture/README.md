@@ -16,3 +16,5 @@ own detailed implementation and release state.
 
 Update the owning map when a shared relationship changes. Do not copy member
 backlogs, exact schemas or current release inventories into this directory.
+
+For the project boundary, start with [FG participation and local role](fg-project-role.md). For the human specification reader and native build/check commands, see `spec-book/README.md`.

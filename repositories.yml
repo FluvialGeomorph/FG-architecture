@@ -92,8 +92,7 @@ repositories:
         - README.md
         - _quarto.yml
         - SoftwareRequirements.qmd
-    open_questions:
-      - The README Description still calls this the technical manual; correct that wording in the owning repository without changing its established user-procedure role.
+    open_questions: []
 
   - name: fluvgeo
     github_url: https://github.com/FluvialGeomorph/fluvgeo
@@ -154,6 +153,9 @@ repositories:
       - DESCRIPTION
       - man/
       - NEWS.md
+      - dev/
+      - spec-book/
+      - _pkgdown.yml
     evidence:
       classification: verified
       sources:

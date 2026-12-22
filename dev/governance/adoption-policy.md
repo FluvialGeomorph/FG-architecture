@@ -26,6 +26,12 @@ do not invent historical seed text or edit hashes to suppress findings.
 
 ## Adoption declaration
 
+The owner accepted [project-wide participation and book placement](../features/project-context-participation.md)
+for all eleven core repositories on 2026-12-22. That agreement defines the reviewed
+tooling baseline, conditional organization routing, standard-tool preference and
+the distinction between package-site books and developer-only books. Adoption is
+reviewed locally; shared package installation is not a rollout mechanism.
+
 A repository is adopted only when its maintainers approve the local structure, its root routing and links validate, repository checks pass or documented exceptions are accepted, and its local record identifies the standard version and intentional deviations. A catalog entry alone does not declare adoption.
 
 ## FG-architecture local declaration
@@ -53,7 +59,9 @@ Historical seed bodies were unavailable; explicit retain/replace resolutions
 were used rather than inventing baselines. Expected repository-owned-content
 warnings remain meaningful, not validation failures.
 
-The optional native specification book adds a human reading interface without
-changing source authority. This local adoption does not upgrade siblings, alter
-runtime dependencies or authorize publication. See the build procedure in
-`spec-book/README.md`.
+The native specification book adds a developer reading interface without changing
+source authority. Its local output is now ignored `dev-spec/`, following the
+owner's project-wide placement agreement. The broader eleven-repository adoption
+uses independent native plans and preserves local instructions; it does not
+change analyst runtime dependencies or authorize publication. See the build
+procedure in `spec-book/README.md` and each member's local adoption record.

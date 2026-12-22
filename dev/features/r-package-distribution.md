@@ -118,6 +118,11 @@ change is part of this packaging agreement.
 
 ## Producer deliverables
 
+Choose maintained targets under the [supported-R/security requirement](supported-r-and-security-maintenance.md).
+Earlier 4.5.x/4.6.x candidate coverage below is historical planning, not a permanent
+support promise. Binary compatibility or an available asset does not establish
+that the runtime still receives security maintenance.
+
 - Manually build ordinary Windows R package ZIPs with standard R tooling and the
   appropriate maintainer toolchain. Publish them on the owning backend's versioned
   GitHub release alongside its portable source tarball, under its normal release
