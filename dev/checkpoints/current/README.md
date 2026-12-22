@@ -1,5 +1,12 @@
 # Current checkpoints
 
-This directory contains one maintained checkpoint per active, resumable work stream. Do not put completed-task reports, design decisions, transcripts, or speculative backlog here. Create or update a file only when meaningful unfinished state remains. The work-stream owner maintains it until completion, then promotes durable outcomes and archives or removes it. Files must follow the checkpoint schema and never override durable artifacts.
+Maintain one checkpoint per active, resumable work stream. Follow the
+[checkpoint schema](../../schemas/checkpoint.md); checkpoints never override
+durable requirements, decisions or implementation evidence.
 
-There is no active checkpoint for the completed version 0.1 bootstrap.
+- [Analyst R package distribution rollout](r-package-distribution-rollout.md):
+  accepted agreement, backend preparation and deferred toolbox fallback/adoption.
+
+The version-0.1 bootstrap is complete and has no active checkpoint. Archive or
+remove a work-stream checkpoint after its useful unfinished work is resolved;
+do not retain routine completion reports or full conversations.

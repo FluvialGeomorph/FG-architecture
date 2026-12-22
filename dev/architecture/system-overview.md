@@ -1,79 +1,150 @@
 # System overview
 
+Reviewed against member metadata and maintained documentation on 2026-12-22.
+Here, **verified** means inspected source/documentation unless a bounded execution
+record is explicitly cited. It does not mean every member release or platform has
+been tested. Member plans own current task order and implementation evidence.
+
+## Current replacement-tool design boundary
+
+[ADR-0007](../decisions/adr-0007-owner-led-toolbox-redesign.md) established owner-led
+workflow/API design instead of opportunistic ArcPy ports.
+[ADR-0008](../decisions/adr-0008-shiny-led-new-project-design.md) selected the Shiny
+new-project entry and parallel QGIS design.
+[ADR-0009](../decisions/adr-0009-stepwise-open-source-workflow-migration.md) refines
+that direction into accepted stepwise implementation through FG Studio. The
+earlier pause is not a blanket prohibition on subsequently approved increments.
+
+FG Studio has progressed beyond its initial Study Area starter through terrain,
+Hydro, Flowline, Flowline Points and cross-section development. Its
+[project plan](../../../fgstudio/dev/goals/project-plan.md) and
+[application architecture](../../../fgstudio/dev/architecture/design.md) own the
+actual implemented, accepted, parked and unqualified boundaries. Do not restart
+the September starter discussion or select an unapproved next scientific slice
+from this overview. The [charrette](../features/toolbox-redesign-charrette.md)
+retains design principles and the context of that initial selection.
+
+Production ArcGIS remains supported. ohwm2 is the canonical shared Shiny
+application for its downstream customer applications; FG Studio is independent
+and does not silently migrate those applications. Future thin desktop convergence
+must preserve existing clients and legacy output contracts.
+
+## User-tooling capability boundary
+
+The accepted [deterministic tooling decision](../decisions/adr-0006-deterministic-user-tooling.md)
+requires supported analyst workflows to use implemented methods and traditional
+data services without generative-AI service access. AI-assisted development is
+separate. This is a requirement, not a completed audit of every runtime.
+
 ## Ecosystem
 
-FluvialGeomorph is a set of independently versioned repositories:
+| Repository | Role and boundary |
+| --- | --- |
+| RegionalCurve | Regional hydraulic geometry data and calculations. |
+| fluvgeo | Shared scientific methods, validation, geospatial contracts, plots and reports. |
+| fluvgeodata | Reusable test fixtures and retained source evidence; not a normal analyst prerequisite. |
+| FluvialGeomorph-toolbox | Production Windows ArcGIS Pro orchestration and remaining legacy derivations. |
+| fg-qgis-toolbox (`fgqgis`) | Developing open-source desktop tools using the QGIS R Provider and shared backend. |
+| ohwm2 | Canonical shared OHWM Shiny app and existing customer-app foundation. |
+| fgstudio | Independent, local-first Shiny implementation/review loop for the developing workflow. |
+| FGDB | Governed identities, enterprise/roll-up model, delivery and compatibility contracts. |
+| FG-User-Manual | Production analyst procedures and report review. |
+| FG-Tech-Manual | Scientific methods and technical reference. |
+| FG-architecture | Cross-repository map, shared agreements and context governance. |
 
-- `RegionalCurve` owns regional hydraulic geometry data and related R calculations.
-- `fluvgeodata` owns packaged fixtures used to test `fluvgeo`.
-- `fluvgeo` owns shared R-side fluvial geomorphic calculations, geospatial contracts, plots, and reports.
-- `FluvialGeomorph-toolbox` owns ArcGIS/Python orchestration and calls `fluvgeo` for many calculations and reports.
-- `ohwm2` owns an interactive Shiny workflow and imports `fluvgeo`.
-- `FG-User-Manual` owns user procedures and report-review guidance.
-- `FG-Tech-Manual` owns technical methods and system reference material.
-- `FG-architecture` owns organization-level roles, relationships, and context governance.
-
-These statements are `verified` by repository metadata, code calls, and maintained documentation listed in [the catalog](../../repositories.yml). Exact scientific approval ownership and the current hosted target for `ohwm2` remain `unknown`.
+The [catalog](../../repositories.yml) gives source evidence and uncertainties;
+the [dependency map](dependency-map.md) distinguishes runtime, test and contract
+relationships. Generic `reproducibleai` tooling is a development aid, not an FG
+scientific runtime. Customer deployments remain locally governed downstream
+applications, not additional canonical backends.
 
 ## Runtime and publication view
 
 ```text
-RegionalCurve ──> fluvgeo <── fluvgeodata (test fixtures)
-                     │
-                     ├──> FluvialGeomorph-toolbox ──> desktop ArcGIS users
-                     └──> ohwm2 ──> Shiny application users
+RegionalCurve -> fluvgeo <- fluvgeodata (optional tests)
+                    |
+                    +-> FluvialGeomorph-toolbox (production ArcGIS Pro)
+                    +-> fg-qgis-toolbox (developing QGIS client)
+                    +-> ohwm2 (existing shared/customer Shiny workflow)
+                    +-> fgstudio (independent implementation-first client)
 
-FG-User-Manual ──> user procedures
-FG-Tech-Manual ──> methods and technical reference
-FG-architecture ──> organization context for maintainers and cross-repo work
+FGDB contracts <-> qualified fluvgeo/FG Studio implementation evidence
+Manuals <-> production procedures, methods and accepted migration documentation
+FG-architecture -> shared ownership/contract map; member repositories own releases
 ```
 
-The arrows represent documented dependency or consumption, not source-code ownership transfer.
+Arrows show consumption or evidence exchange, not ownership transfer, package
+import cycles or proof of complete deployment. In particular, FG Studio's local
+persistence is not an implemented enterprise connection.
 
 ## Local deliverables during open-source migration
 
-The accepted [folder-based delivery decision](../decisions/adr-0004-folder-based-spatial-deliverables.md)
-uses GeoPackage vectors/tables, external GeoTIFF terrain and explicit metadata
-links within a Reach–Survey–Event folder. It does not rely on analytical raster
-GeoPackage interoperability with Esri. FGDB and fg-qgis-toolbox participate in
-this developing migration alongside the established backend and clients; this
-does not imply deployed integration or replacement of production ArcGIS.
+[ADR-0004](../decisions/adr-0004-folder-based-spatial-deliverables.md) selects
+Reach-Survey-Event folders with GeoPackage vectors/tables, external GeoTIFF
+analytical terrain and linked metadata. The numerical raster experiment is
+bounded evidence; it does not establish universal GeoPackage support/non-support
+or qualification of the complete folder workflow.
+
+[ADR-0005](../decisions/adr-0005-analyst-staged-archive-migration.md) distinguishes
+untouched legacy archives, analyst-configured FileGDB staging, separately
+qualified GPKG-folder delivery and governed FGDB loading. New projects do not
+manufacture a FileGDB migration intermediate. Production archives are not
+automatically converted, rewritten or retired.
+
+FGDB's [legacy producer compatibility contract](../../../FGDB/dev/schemas/legacy-derived-feature-compatibility.md)
+preserves established layer/field names, types, units and meanings for replacement
+outputs. Accepted invariants constrain implementation, while FG Studio/fluvgeo
+evidence can expose missing physical bindings for FGDB review. Neither an
+unresolved enterprise schema nor an application convenience settles that contract
+alone. FGDB owns its [current initiative](../../../FGDB/dev/goals/initiative-brief.md)
+and detailed schemas.
+
+## Study definition: two entry workflows, one shared configuration
+
+New projects progressively define intended scope; legacy projects reconstruct
+scope from surviving evidence. Planned observations are distinct from actual
+acquisitions, and open design choices are not missing historical facts.
+Define Study Area, Staging Report, neutral Study Area Report and Terrain
+Development are intended shared-context views, not four mandatory documents or
+separate client schemas. See [reporting intent](../../../fluvgeo/dev/goals/reporting-intent.md)
+for their governing meaning and member features for implemented coverage.
 
 ## Open-source migration: why the pieces fit together
 
-**Accepted direction:** make it practical for more analysts to define, describe
-and reconstruct a Study Area before Level 1, using shared fluvgeo methods from
-QGIS and Shiny. A durable visual report should explain **what is known and what
-the analyst needs to do next**. FGDB preparation is one use of this workflow,
-not the only reason to build it. Existing ArcGIS production work continues.
-See [reporting intent](../../../fluvgeo/dev/goals/reporting-intent.md) and
-[the parallel migration decision](../../../fg-qgis-toolbox/dev/decisions/ADR-0001-parallel-open-source-migration.md).
+The outcome is an accessible, scientifically accountable path from Study Area
+definition and terrain preparation to L1/L2/L3 analysis. The production manual
+sequence is workflow evidence, not a demand for one-for-one ArcPy tool ports.
+Reuse shared fluvgeo methods, reduce avoidable interactions, and preserve
+consequential analyst decisions. FGDB preparation is one use of this work, not
+its only purpose.
 
-| Part | Contribution to that outcome | Authoritative detail |
-| --- | --- | --- |
-| fluvgeo | Shared science, network preparation, study assessment and reports. | [Backend plan](../../../fluvgeo/dev/goals/project-plan.md) |
-| fg-qgis-toolbox | Thin desktop tools invoking those methods through the R Provider. | [Desktop plan](../../../fg-qgis-toolbox/dev/goals/project-plan.md) |
-| ohwm2 / Shiny | Web interaction with the shared backend; selective prompts are the migration target, not a deployed claim. | [Backend/client boundary](../../../fluvgeo/dev/architecture/backend-ecosystem.md) |
-| FGDB | Governed identities, relationships and enterprise loading contracts. | [Initiative and current focus](../../../FGDB/dev/goals/initiative-brief.md) |
-| fluvgeodata | Retained evidence and representative fixtures; originals remain unchanged. | [Fixture storage direction](../../../fluvgeodata/inst/extdata/README-storage.md) |
+Storage qualification and QGIS execution qualification answer different questions.
+[FGDB's storage findings](../../../FGDB/dev/experiments/geopackage-raster/FINAL-FINDINGS.md)
+explain the external-GeoTIFF direction;
+[QGIS Provider qualification](../../../fg-qgis-toolbox/dev/features/qgis-provider-qualification.md)
+establishes bounded invocation/report agreement, not production parity.
+The [QGIS plan](../../../fg-qgis-toolbox/dev/goals/project-plan.md), FG Studio plan
+and backend contracts own later results and remaining limits. Neither these
+earlier experiments nor this map authorizes new scientific implementation,
+customer deployment or ArcGIS cutover.
 
-Two different experiments support this direction. **Verified, reviewed 2026-09-09:**
+## Analyst workstation package distribution
 
-| Question | What was established | What it does not establish |
-| --- | --- | --- |
-| Can one GeoPackage replace the File GDB terrain container across clients? | The tested ArcGIS writer changed numerical terrain into image values. The accepted delivery remains a folder with vector/table GeoPackages, GeoTIFF terrain and linked metadata. [Storage findings](../../../FGDB/dev/experiments/geopackage-raster/FINAL-FINDINGS.md) | Universal raster non-support, or qualification of the complete folder workflow. |
-| Can QGIS invoke the same R analysis reliably? | One read-only network report ran through the actual R Provider and agreed with direct R. Inherited spatial settings and a separate QGIS installation conflict were addressed. [Execution findings](../../../fg-qgis-toolbox/dev/features/qgis-provider-qualification.md) | General geometry/raster interchange, complete Study Area reopening, or production readiness. |
-
-The QGIS repair was enabling maintenance, not a new scientific capability or a
-reason to reopen the accepted storage decision. **Proposed immediate next step:**
-an analyst-run isolated desktop trial of the report tool. **Still unfinished:**
-complete saved Study Area/event/shared-terrain binding, broader fixtures and
-folder qualification, selective Shiny integration and enterprise loading.
-Member plans own task ordering and current implementation status; this overview
-maps how the work contributes to the outcome, rather than duplicating task lists.
+The accepted [distribution agreement](../features/r-package-distribution.md)
+targets Windows analyst setup: manual backend binaries, compatible binaries first,
+conditional source compilation with working Rtools, and clear failure otherwise.
+ArcGIS Pro is the current licensed Windows client; the future QGIS install tool
+must use the same backend policy. FG-produced binaries are Windows-only; QGIS
+source builds on other platforms and Linux Shiny source-build policy remain
+separate. Agreement acceptance is not member adoption or release readiness.
+The [active rollout checkpoint](../checkpoints/current/r-package-distribution-rollout.md)
+records the deferred toolbox fallback and backend preparation.
 
 ## Scientific quality boundary
 
-Scientific algorithms require explicit ownership in the implementing repository. Assumptions, units, coordinate systems, datums, valid domains, literature references, and validation evidence belong near that capability. Clients must call the owning implementation or explicitly document an authorized divergence; they must not silently reimplement or reinterpret backend calculations.
-
-Codex may inspect evidence and run verification. Tests establish defined software behavior. Scientific acceptance and any required engineering approval remain human responsibilities. This repository maps those responsibilities but does not itself validate scientific correctness.
+Assumptions, units, reference systems, valid domains, literature and validation
+evidence belong near the implementing capability. Clients must call the owner or
+document an explicitly authorized divergence. Tests establish defined software
+behavior; scientific acceptance and required engineering approval remain human
+responsibilities. This repository maps authority and evidence without claiming
+to validate every scientific result.

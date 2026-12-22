@@ -9,7 +9,7 @@
 7. Obtain human approval for consequential boundary, schema, scientific, release, or deployment choices.
 8. Implement in small reviewable changes, preserving unrelated local work.
 9. Verify producer contracts before consumers, then run each repository's checks and cross-repository integration checks.
-10. Promote durable outcomes in each owning repository and update the organization catalog/architecture if relationships changed.
+10. Promote durable outcomes in each owning repository and update the organization catalog/architecture if relationships changed. Use [specification consistency](maintain-specification-consistency.md) in the same increment: update affected owner/consumer references, retire resolved questions and distinguish accepted, implemented and verified states. Keep shared policy here and local implementation/release evidence with its owner; link instead of copying a second contract.
 11. Confirm Git diffs match the authorized repository set.
 12. Record a checkpoint only for meaningful unfinished work.
 

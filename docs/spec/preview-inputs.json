@@ -1,0 +1,2312 @@
+{
+  "base_commit": "702ede4cd1b3e62943b1d52c34d7fb1ff012ccba",
+  "selected_sources": [
+    "AGENTS.md",
+    "dev/README.md",
+    "dev/agentic-context.yml",
+    "dev/architecture/README.md",
+    "dev/architecture/agentic-context-model.md",
+    "dev/architecture/authority-model.md",
+    "dev/architecture/capability-ownership.md",
+    "dev/architecture/dependency-map.md",
+    "dev/architecture/system-overview.md",
+    "dev/checkpoints/README.md",
+    "dev/checkpoints/archive/README.md",
+    "dev/checkpoints/current/README.md",
+    "dev/checkpoints/current/r-package-distribution-rollout.md",
+    "dev/checkpoints/template.md",
+    "dev/decisions/README.md",
+    "dev/decisions/adr-0001-organization-context-repository.md",
+    "dev/decisions/adr-0002-agentic-context-standard.md",
+    "dev/decisions/adr-0003-checkpoints-over-session-transcripts.md",
+    "dev/decisions/adr-0004-folder-based-spatial-deliverables.md",
+    "dev/decisions/adr-0005-analyst-staged-archive-migration.md",
+    "dev/decisions/adr-0006-deterministic-user-tooling.md",
+    "dev/decisions/adr-0007-owner-led-toolbox-redesign.md",
+    "dev/decisions/adr-0008-shiny-led-new-project-design.md",
+    "dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md",
+    "dev/decisions/template.md",
+    "dev/features/README.md",
+    "dev/features/r-package-distribution.md",
+    "dev/features/shiny-l1-backward-trace.md",
+    "dev/features/toolbox-redesign-charrette.md",
+    "dev/goals/README.md",
+    "dev/goals/project-goals.md",
+    "dev/governance/README.md",
+    "dev/governance/adoption-policy.md",
+    "dev/governance/artifact-lifecycle.md",
+    "dev/governance/artifact-standard.md",
+    "dev/schemas/README.md",
+    "dev/schemas/checkpoint.md",
+    "dev/schemas/repository-catalog.md",
+    "dev/scripts/README.md",
+    "dev/workflows/README.md",
+    "dev/workflows/adopt-agentic-context.md",
+    "dev/workflows/complete-development-task.md",
+    "dev/workflows/conversational-onboarding.md",
+    "dev/workflows/cross-repository-change.md",
+    "dev/workflows/maintain-specification-consistency.md",
+    "dev/workflows/review-context-health.md",
+    "dev/workflows/update-agentic-context.md"
+  ],
+  "scope": "Included dev artifacts plus AGENTS, with explicit exclusions",
+  "acceptance": "Presentation only; source acceptance, implementation, and verification remain distinct",
+  "dirty_tracked_files": [
+    "AGENTS.md",
+    "README.md",
+    "dev/agentic-context.yml",
+    "dev/architecture/README.md",
+    "dev/architecture/agentic-context-model.md",
+    "dev/architecture/capability-ownership.md",
+    "dev/architecture/dependency-map.md",
+    "dev/architecture/system-overview.md",
+    "dev/checkpoints/current/README.md",
+    "dev/decisions/README.md",
+    "dev/features/README.md",
+    "dev/goals/README.md",
+    "dev/goals/project-goals.md",
+    "dev/governance/adoption-policy.md",
+    "dev/workflows/README.md",
+    "dev/workflows/complete-development-task.md",
+    "dev/workflows/cross-repository-change.md",
+    "dev/workflows/review-context-health.md",
+    "repositories.yml",
+    ".Rbuildignore",
+    ".gitattributes",
+    "dev/checkpoints/current/r-package-distribution-rollout.md",
+    "dev/decisions/adr-0005-analyst-staged-archive-migration.md",
+    "dev/decisions/adr-0006-deterministic-user-tooling.md",
+    "dev/decisions/adr-0007-owner-led-toolbox-redesign.md",
+    "dev/decisions/adr-0008-shiny-led-new-project-design.md",
+    "dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md",
+    "dev/features/r-package-distribution.md",
+    "dev/features/shiny-l1-backward-trace.md",
+    "dev/features/toolbox-redesign-charrette.md",
+    "dev/workflows/conversational-onboarding.md",
+    "dev/workflows/maintain-specification-consistency.md",
+    "dev/workflows/update-agentic-context.md",
+    "docs/spec/artifact-agents-md-a54ff182c7e8.html",
+    "docs/spec/artifact-dev-agentic-context-yml-d4d514f37240.html",
+    "docs/spec/artifact-dev-architecture-agentic-context-model-md-08ae2cc0a2e8.html",
+    "docs/spec/artifact-dev-architecture-authority-model-md-8955f56b187d.html",
+    "docs/spec/artifact-dev-architecture-capability-ownership-md-6ce4dfde6501.html",
+    "docs/spec/artifact-dev-architecture-dependency-map-md-e4e8fdeaadc7.html",
+    "docs/spec/artifact-dev-architecture-readme-md-231d927c71d3.html",
+    "docs/spec/artifact-dev-architecture-system-overview-md-734870580db3.html",
+    "docs/spec/artifact-dev-checkpoints-archive-readme-md-e71897fa1783.html",
+    "docs/spec/artifact-dev-checkpoints-current-r-package-distribution-rollout-md-c6324dc13c3c.html",
+    "docs/spec/artifact-dev-checkpoints-current-readme-md-0ba8fcb98135.html",
+    "docs/spec/artifact-dev-checkpoints-readme-md-15edbe0b5757.html",
+    "docs/spec/artifact-dev-checkpoints-template-md-ce7760ab80c5.html",
+    "docs/spec/artifact-dev-decisions-adr-0001-organization-context-repository-md-fc39b56cd821.html",
+    "docs/spec/artifact-dev-decisions-adr-0002-agentic-context-standard-md-d647e8ebc2b7.html",
+    "docs/spec/artifact-dev-decisions-adr-0003-checkpoints-over-session-transcripts-md-1b6079282f6c.html",
+    "docs/spec/artifact-dev-decisions-adr-0004-folder-based-spatial-deliverables-md-d524d797f15b.html",
+    "docs/spec/artifact-dev-decisions-adr-0005-analyst-staged-archive-migration-md-23911c635cac.html",
+    "docs/spec/artifact-dev-decisions-adr-0006-deterministic-user-tooling-md-aa4c9a61b35d.html",
+    "docs/spec/artifact-dev-decisions-adr-0007-owner-led-toolbox-redesign-md-39c9ee6e4d0a.html",
+    "docs/spec/artifact-dev-decisions-adr-0008-shiny-led-new-project-design-md-795cd69f7390.html",
+    "docs/spec/artifact-dev-decisions-adr-0009-stepwise-open-source-workflow-migration-md-aa7ec4e63236.html",
+    "docs/spec/artifact-dev-decisions-readme-md-7b9b778edd39.html",
+    "docs/spec/artifact-dev-decisions-template-md-6fa85850446a.html",
+    "docs/spec/artifact-dev-features-r-package-distribution-md-b40e3163fee5.html",
+    "docs/spec/artifact-dev-features-readme-md-45d4670c379d.html",
+    "docs/spec/artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40.html",
+    "docs/spec/artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3.html",
+    "docs/spec/artifact-dev-goals-project-goals-md-ded30fb24300.html",
+    "docs/spec/artifact-dev-goals-readme-md-5c92c8f0c939.html",
+    "docs/spec/artifact-dev-governance-adoption-policy-md-0d531f4c278b.html",
+    "docs/spec/artifact-dev-governance-artifact-lifecycle-md-edba5d2742e2.html",
+    "docs/spec/artifact-dev-governance-artifact-standard-md-07329c290db3.html",
+    "docs/spec/artifact-dev-governance-readme-md-9459f8a4e75b.html",
+    "docs/spec/artifact-dev-readme-md-e14025c0fa40.html",
+    "docs/spec/artifact-dev-schemas-checkpoint-md-121f6ecbca53.html",
+    "docs/spec/artifact-dev-schemas-readme-md-443593e1f6cc.html",
+    "docs/spec/artifact-dev-schemas-repository-catalog-md-7ccd60a0f2d8.html",
+    "docs/spec/artifact-dev-scripts-readme-md-8a962f64929a.html",
+    "docs/spec/artifact-dev-workflows-adopt-agentic-context-md-b58bdb541c6c.html",
+    "docs/spec/artifact-dev-workflows-complete-development-task-md-7ca505f3f194.html",
+    "docs/spec/artifact-dev-workflows-conversational-onboarding-md-f30e3fe77e05.html",
+    "docs/spec/artifact-dev-workflows-cross-repository-change-md-5bfc735016f7.html",
+    "docs/spec/artifact-dev-workflows-maintain-specification-consistency-md-b27daf0db3e7.html",
+    "docs/spec/artifact-dev-workflows-readme-md-2d675b8734f3.html",
+    "docs/spec/artifact-dev-workflows-review-context-health-md-d902bf265556.html",
+    "docs/spec/artifact-dev-workflows-update-agentic-context-md-3f01b13bf438.html",
+    "docs/spec/catalogue.html",
+    "docs/spec/external-references.html",
+    "docs/spec/index.html",
+    "docs/spec/part-architecture.html",
+    "docs/spec/part-continuity.html",
+    "docs/spec/part-decisions.html",
+    "docs/spec/part-governance.html",
+    "docs/spec/part-intent.html",
+    "docs/spec/part-reference.html",
+    "docs/spec/part-verification.html",
+    "docs/spec/presentation.css",
+    "docs/spec/preview-inputs.json",
+    "docs/spec/references/repositories.yml",
+    "docs/spec/review.html",
+    "docs/spec/search.json",
+    "docs/spec/site_libs/bootstrap/bootstrap-f37043fca5f9b6498928b04d5d352ac5.min.css",
+    "docs/spec/site_libs/bootstrap/bootstrap-icons.css",
+    "docs/spec/site_libs/bootstrap/bootstrap-icons.woff",
+    "docs/spec/site_libs/bootstrap/bootstrap.min.js",
+    "docs/spec/site_libs/clipboard/clipboard.min.js",
+    "docs/spec/site_libs/quarto-html/anchor.min.js",
+    "docs/spec/site_libs/quarto-html/popper.min.js",
+    "docs/spec/site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css",
+    "docs/spec/site_libs/quarto-html/quarto.js",
+    "docs/spec/site_libs/quarto-html/scrollable-regions/scrollable-regions.js",
+    "docs/spec/site_libs/quarto-html/tabsets/tabsets.js",
+    "docs/spec/site_libs/quarto-html/tippy.css",
+    "docs/spec/site_libs/quarto-html/tippy.umd.min.js",
+    "docs/spec/site_libs/quarto-nav/headroom.min.js",
+    "docs/spec/site_libs/quarto-nav/quarto-nav.js",
+    "docs/spec/sources/AGENTS.md",
+    "docs/spec/sources/dev/README.md",
+    "docs/spec/sources/dev/agentic-context.yml",
+    "docs/spec/sources/dev/architecture/README.md",
+    "docs/spec/sources/dev/architecture/agentic-context-model.md",
+    "docs/spec/sources/dev/architecture/authority-model.md",
+    "docs/spec/sources/dev/architecture/capability-ownership.md",
+    "docs/spec/sources/dev/architecture/dependency-map.md",
+    "docs/spec/sources/dev/architecture/system-overview.md",
+    "docs/spec/sources/dev/checkpoints/README.md",
+    "docs/spec/sources/dev/checkpoints/archive/README.md",
+    "docs/spec/sources/dev/checkpoints/current/README.md",
+    "docs/spec/sources/dev/checkpoints/current/r-package-distribution-rollout.md",
+    "docs/spec/sources/dev/checkpoints/template.md",
+    "docs/spec/sources/dev/decisions/README.md",
+    "docs/spec/sources/dev/decisions/adr-0001-organization-context-repository.md",
+    "docs/spec/sources/dev/decisions/adr-0002-agentic-context-standard.md",
+    "docs/spec/sources/dev/decisions/adr-0003-checkpoints-over-session-transcripts.md",
+    "docs/spec/sources/dev/decisions/adr-0004-folder-based-spatial-deliverables.md",
+    "docs/spec/sources/dev/decisions/adr-0005-analyst-staged-archive-migration.md",
+    "docs/spec/sources/dev/decisions/adr-0006-deterministic-user-tooling.md",
+    "docs/spec/sources/dev/decisions/adr-0007-owner-led-toolbox-redesign.md",
+    "docs/spec/sources/dev/decisions/adr-0008-shiny-led-new-project-design.md",
+    "docs/spec/sources/dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md",
+    "docs/spec/sources/dev/decisions/template.md",
+    "docs/spec/sources/dev/features/README.md",
+    "docs/spec/sources/dev/features/r-package-distribution.md",
+    "docs/spec/sources/dev/features/shiny-l1-backward-trace.md",
+    "docs/spec/sources/dev/features/toolbox-redesign-charrette.md",
+    "docs/spec/sources/dev/goals/README.md",
+    "docs/spec/sources/dev/goals/project-goals.md",
+    "docs/spec/sources/dev/governance/README.md",
+    "docs/spec/sources/dev/governance/adoption-policy.md",
+    "docs/spec/sources/dev/governance/artifact-lifecycle.md",
+    "docs/spec/sources/dev/governance/artifact-standard.md",
+    "docs/spec/sources/dev/schemas/README.md",
+    "docs/spec/sources/dev/schemas/checkpoint.md",
+    "docs/spec/sources/dev/schemas/repository-catalog.md",
+    "docs/spec/sources/dev/scripts/README.md",
+    "docs/spec/sources/dev/workflows/README.md",
+    "docs/spec/sources/dev/workflows/adopt-agentic-context.md",
+    "docs/spec/sources/dev/workflows/complete-development-task.md",
+    "docs/spec/sources/dev/workflows/conversational-onboarding.md",
+    "docs/spec/sources/dev/workflows/cross-repository-change.md",
+    "docs/spec/sources/dev/workflows/maintain-specification-consistency.md",
+    "docs/spec/sources/dev/workflows/review-context-health.md",
+    "docs/spec/sources/dev/workflows/update-agentic-context.md",
+    "docs/spec/spec-book-manifest.json",
+    "spec-book/README.md",
+    "spec-book/_quarto.yml",
+    "spec-book/book.json",
+    "spec-book/catalogue-filter.html",
+    "spec-book/index.qmd",
+    "spec-book/presentation.css",
+    "spec-book/review.qmd",
+    "spec-book/source-links.lua"
+  ],
+  "quarto_version": "1.11.9",
+  "source_and_presentation_sha256": {
+    "AGENTS.md": "d46a2109a16b247d03deeb93d4ccf008738bd35e847d44fa86cb141f3554660e",
+    "dev/README.md": "8a1878d44e59fc7f5c7247713ab85f6a29337adf75ba4f5c88a91e435aaf9465",
+    "dev/agentic-context.yml": "7e21323f033ab03afd694e649320d828d7be6553ee5d49e208927808a70f9295",
+    "dev/architecture/README.md": "3c03de16298ad208910d639b17ad9e3c3be34ebd9402d3d86ba621a4d9baa687",
+    "dev/architecture/agentic-context-model.md": "b0b5b51420cd7bd7dd86247b1a99bbbc3a1d93ceb0058437a5a2dd15a70cdc89",
+    "dev/architecture/authority-model.md": "8e7d7c12c8bd19103e139d65ca99e18b0f6ea1024721ff476a53abe01a8b548d",
+    "dev/architecture/capability-ownership.md": "f9fc6334a729e05755a06ebb97f7050e058d75c23f63db9a77fb1de30fed2487",
+    "dev/architecture/dependency-map.md": "ee939583e4086fa9ddc76d42fd9a8c5541e4f35de06932bf7786692da1fd8482",
+    "dev/architecture/system-overview.md": "bf0705a5a3a7ef1c92361b3969624b411530b5b652ba329ff168e92e0ac0911e",
+    "dev/checkpoints/README.md": "9cb19975ab5e88ac3f159bd6951029d202765e6189d89261dfd51736443a3a53",
+    "dev/checkpoints/archive/README.md": "ab68c3feb61b073e28daa67c715e60a21a9e8b88c16c9273a2344d8db4f91c49",
+    "dev/checkpoints/current/README.md": "9905e669573973681a2b1227eb1f6b0bcb05d6e104761679cfe8a29afac1c12a",
+    "dev/checkpoints/current/r-package-distribution-rollout.md": "1ab33792a706744beddae2e68082b255a08732538fb6e89d989de1a3b7bb683a",
+    "dev/checkpoints/template.md": "f509a21e01284cb17403a6371531567c3ea25347097c0158b371c7e6a7744dc0",
+    "dev/decisions/README.md": "e625f9625948670ddbe2c21344b1bdb29bc28f812bee998a55d3468670b39537",
+    "dev/decisions/adr-0001-organization-context-repository.md": "6936f1779c3911ffc97b39be2b01cab6c2409164e6fa21045fd78199c7f0909c",
+    "dev/decisions/adr-0002-agentic-context-standard.md": "3c4dea5635c1880eb989e9f25fac2cdfff94493a1d06e030cd220b6b217c3306",
+    "dev/decisions/adr-0003-checkpoints-over-session-transcripts.md": "ad73240c77a748c33c8711a399a26b5ed6668e8d7f5c0cd0422d1455aff1f0c6",
+    "dev/decisions/adr-0004-folder-based-spatial-deliverables.md": "43090bf90ddb1166da18a535b884db18bc60bae8f19d455bd7cf0dee26a6ffe4",
+    "dev/decisions/adr-0005-analyst-staged-archive-migration.md": "f1c9118ba68826c2b971cead70635dd46940c2e144634c080bbcfde62501d164",
+    "dev/decisions/adr-0006-deterministic-user-tooling.md": "373cbbb761f8d679efd2fdf4633786aa7b051f938d0bd6c494a749bbd887d9e0",
+    "dev/decisions/adr-0007-owner-led-toolbox-redesign.md": "39066e3ec54e93d1313b5f005d86bace58c8bb470bd074b20f9817a698370d1a",
+    "dev/decisions/adr-0008-shiny-led-new-project-design.md": "0e744039d91e3c45be4f459711f5541bcd90e2178e02a51584b084856127cf7b",
+    "dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md": "c3f138f7c8317c3e10a86a5ad37a8dbb1648c8afb8201913bce2248114503edc",
+    "dev/decisions/template.md": "0255cf47912f1ede8e9721cf9ec07cea806d6c42ba7977a9c30d54a755871dd5",
+    "dev/features/README.md": "b3c7c3ff8fbabeae95961b130a03b38aeacdc45baa74ed92d1c00b0fa0889f6a",
+    "dev/features/r-package-distribution.md": "b97344841057374ef73789842a954d60e062213bf63725fef0ddf56cacc23640",
+    "dev/features/shiny-l1-backward-trace.md": "7ba0c4d382a690beff35197bba8305d7cca9662ce94374d4dd1435c43194a12c",
+    "dev/features/toolbox-redesign-charrette.md": "79eb3b642a62b9e1a1dadbdc0f749af0f0d6bad99f3998e8fdb9effd4745ee63",
+    "dev/goals/README.md": "c3ce4c91939cfa2064e651aa1e444628c074fcd196e76cdd679b4984c1fac2a2",
+    "dev/goals/project-goals.md": "42e5afd3ce6738a07401713fc959334207735db89ff570b7957c05ec872949df",
+    "dev/governance/README.md": "54efa7254e2207baad78b7ebc4d5c596d18b088b18ba11498f041e1ab6c0334b",
+    "dev/governance/adoption-policy.md": "6a7731e693a85842b4938062d4fb370637c946d3c0614f114d84be316b776d56",
+    "dev/governance/artifact-lifecycle.md": "8f1e4286dd3d802654495ab4f9902735e928d5a254c589e415728383b85ae71e",
+    "dev/governance/artifact-standard.md": "02cbe979ed83c52709c9efd05f8cfb8cf57fd1f1ee67575b04e907f7042db6cb",
+    "dev/schemas/README.md": "159be02d5dcbd8cd900f5751db82f7ee98f63ef7371b01ac5633614907ca0658",
+    "dev/schemas/checkpoint.md": "9b5ce7b6e5a4a7acced550a410b65014117181a72a60186fac4a34a35b3f15b4",
+    "dev/schemas/repository-catalog.md": "82aebb10db4585d16bc25261015cde92fffcbf658134319601fbaa5529d30e06",
+    "dev/scripts/README.md": "62f52fe46c1bfbea8b687c5851ddaf9dc81850031bfa030b3430106851faa151",
+    "dev/workflows/README.md": "6575f02d0fd3f810ac088ba4900c32d5d4daccd52ea70dadf6bcb95d5e5a96e5",
+    "dev/workflows/adopt-agentic-context.md": "97d179de32363703ae0f99bd40722d6c60ca5ba33d22536969e261916f99c771",
+    "dev/workflows/complete-development-task.md": "318b92e9aee36fcad8b541bc921b5154bdb2324116c20472c4699e2edbea49d0",
+    "dev/workflows/conversational-onboarding.md": "90de9469586a688a43ca52e7f7853f5ecd9db551a867e6ea5b2061e4dcf7363f",
+    "dev/workflows/cross-repository-change.md": "a86e000fc5b9bc812e98953414d18fbe6dc40ddba048d64bf3dabf50b32f83c2",
+    "dev/workflows/maintain-specification-consistency.md": "13f0b8fe4e4306adc29f2fea9cfb87b4822275589c1c40e4387862ce8efda3db",
+    "dev/workflows/review-context-health.md": "f4389cc17a1a223effef213ab40360d68120391a5f5ef6000f4faf4a55ff226e",
+    "dev/workflows/update-agentic-context.md": "327c8d687af8f5fe3d5ba3e0d18cd007e392088607a73e07f4e99153fb448d17",
+    "spec-book/README.md": "d60c8f0a1ff35d6acade6d216642db7a7d49d55f46fa9d73b63e3072952815c8",
+    "spec-book/_quarto.yml": "bc5951b61167dc6fa1b9a5bb85c4131fa15b3056a65410ea3ebd25e9b510f589",
+    "spec-book/book.json": "a4b01e588b1218fd748ddbaeb1ca6fd6b966257acde80cfbe12ef95f2690e048",
+    "spec-book/catalogue-filter.html": "65faf4566f2b366e7ac2b1746eace7c2062965959605a919be10924d511f69bc",
+    "spec-book/index.qmd": "ad189c8747161be4026681ce49453d05df9ed200e50f023fd5c52baf5e169c12",
+    "spec-book/presentation.css": "b660f30e52a68222a431ac3ec71c495f171c4abe2f3fa98a2f67520f774eed71",
+    "spec-book/review.qmd": "844ebd223e9fff4934414f33e5c122bca2a6a39c4e4fe83ebf7c902fb3a29116",
+    "spec-book/source-links.lua": "7608d7d193a9d187195ec823cf5636082eb39a3a1d332e6478eba26906739d4e",
+    "repositories.yml": "084462fa2e80b2a54bb23b88c2612f25c52cc50141dcb964bc0d59e1d1386f17"
+  },
+  "coverage": [
+    {
+      "path": "AGENTS.md",
+      "title": "Agent instructions",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-agents-md-a54ff182c7e8.html",
+      "sha256": "d46a2109a16b247d03deeb93d4ccf008738bd35e847d44fa86cb141f3554660e",
+      "reading_group": "mixed",
+      "_row": "AGENTS.md"
+    },
+    {
+      "path": "dev/README.md",
+      "title": "The artifact framework",
+      "part": "framework",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-readme-md-e14025c0fa40.html",
+      "sha256": "8a1878d44e59fc7f5c7247713ab85f6a29337adf75ba4f5c88a91e435aaf9465",
+      "reading_group": "mixed",
+      "_row": "dev/README.md"
+    },
+    {
+      "path": "dev/agentic-context.yml",
+      "title": "Installed scaffold manifest",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-agentic-context-yml-d4d514f37240.html",
+      "sha256": "7e21323f033ab03afd694e649320d828d7be6553ee5d49e208927808a70f9295",
+      "reading_group": "project",
+      "_row": "dev/agentic-context.yml"
+    },
+    {
+      "path": "dev/architecture/README.md",
+      "title": "architecture artifact conventions",
+      "part": "architecture",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-architecture-readme-md-231d927c71d3.html",
+      "sha256": "3c03de16298ad208910d639b17ad9e3c3be34ebd9402d3d86ba621a4d9baa687",
+      "reading_group": "mixed",
+      "_row": "dev/architecture/README.md"
+    },
+    {
+      "path": "dev/architecture/agentic-context-model.md",
+      "title": "Agentic context model",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-architecture-agentic-context-model-md-08ae2cc0a2e8.html",
+      "sha256": "b0b5b51420cd7bd7dd86247b1a99bbbc3a1d93ceb0058437a5a2dd15a70cdc89",
+      "reading_group": "project",
+      "_row": "dev/architecture/agentic-context-model.md"
+    },
+    {
+      "path": "dev/architecture/authority-model.md",
+      "title": "Authority model",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-architecture-authority-model-md-8955f56b187d.html",
+      "sha256": "8e7d7c12c8bd19103e139d65ca99e18b0f6ea1024721ff476a53abe01a8b548d",
+      "reading_group": "project",
+      "_row": "dev/architecture/authority-model.md"
+    },
+    {
+      "path": "dev/architecture/capability-ownership.md",
+      "title": "Capability ownership",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-architecture-capability-ownership-md-6ce4dfde6501.html",
+      "sha256": "f9fc6334a729e05755a06ebb97f7050e058d75c23f63db9a77fb1de30fed2487",
+      "reading_group": "project",
+      "_row": "dev/architecture/capability-ownership.md"
+    },
+    {
+      "path": "dev/architecture/dependency-map.md",
+      "title": "Dependency map",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-architecture-dependency-map-md-e4e8fdeaadc7.html",
+      "sha256": "ee939583e4086fa9ddc76d42fd9a8c5541e4f35de06932bf7786692da1fd8482",
+      "reading_group": "project",
+      "_row": "dev/architecture/dependency-map.md"
+    },
+    {
+      "path": "dev/architecture/system-overview.md",
+      "title": "System overview",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-architecture-system-overview-md-734870580db3.html",
+      "sha256": "bf0705a5a3a7ef1c92361b3969624b411530b5b652ba329ff168e92e0ac0911e",
+      "reading_group": "project",
+      "_row": "dev/architecture/system-overview.md"
+    },
+    {
+      "path": "dev/checkpoints/README.md",
+      "title": "checkpoints artifact conventions",
+      "part": "continuity",
+      "role": "Resumable/historical context; follow current owners",
+      "rendered": true,
+      "page": "artifact-dev-checkpoints-readme-md-15edbe0b5757.html",
+      "sha256": "9cb19975ab5e88ac3f159bd6951029d202765e6189d89261dfd51736443a3a53",
+      "reading_group": "mixed",
+      "_row": "dev/checkpoints/README.md"
+    },
+    {
+      "path": "dev/checkpoints/archive/README.md",
+      "title": "archive artifact conventions",
+      "part": "continuity",
+      "role": "Resumable/historical context; follow current owners",
+      "rendered": true,
+      "page": "artifact-dev-checkpoints-archive-readme-md-e71897fa1783.html",
+      "sha256": "ab68c3feb61b073e28daa67c715e60a21a9e8b88c16c9273a2344d8db4f91c49",
+      "reading_group": "mixed",
+      "_row": "dev/checkpoints/archive/README.md"
+    },
+    {
+      "path": "dev/checkpoints/current/README.md",
+      "title": "current artifact conventions",
+      "part": "continuity",
+      "role": "Resumable/historical context; follow current owners",
+      "rendered": true,
+      "page": "artifact-dev-checkpoints-current-readme-md-0ba8fcb98135.html",
+      "sha256": "9905e669573973681a2b1227eb1f6b0bcb05d6e104761679cfe8a29afac1c12a",
+      "reading_group": "mixed",
+      "_row": "dev/checkpoints/current/README.md"
+    },
+    {
+      "path": "dev/checkpoints/current/r-package-distribution-rollout.md",
+      "title": "Checkpoint: Analyst workstation R package distribution",
+      "part": "continuity",
+      "role": "Resumable/historical context; follow current owners",
+      "rendered": true,
+      "page": "artifact-dev-checkpoints-current-r-package-distribution-rollout-md-c6324dc13c3c.html",
+      "sha256": "1ab33792a706744beddae2e68082b255a08732538fb6e89d989de1a3b7bb683a",
+      "reading_group": "project",
+      "_row": "dev/checkpoints/current/r-package-distribution-rollout.md"
+    },
+    {
+      "path": "dev/checkpoints/template.md",
+      "title": "Checkpoint: Work-stream title",
+      "part": "reference",
+      "role": "Template; not an accepted project decision",
+      "rendered": true,
+      "page": "artifact-dev-checkpoints-template-md-ce7760ab80c5.html",
+      "sha256": "f509a21e01284cb17403a6371531567c3ea25347097c0158b371c7e6a7744dc0",
+      "reading_group": "mixed",
+      "_row": "dev/checkpoints/template.md"
+    },
+    {
+      "path": "dev/decisions/README.md",
+      "title": "decisions artifact conventions",
+      "part": "decisions",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-decisions-readme-md-7b9b778edd39.html",
+      "sha256": "e625f9625948670ddbe2c21344b1bdb29bc28f812bee998a55d3468670b39537",
+      "reading_group": "mixed",
+      "_row": "dev/decisions/README.md"
+    },
+    {
+      "path": "dev/decisions/adr-0001-organization-context-repository.md",
+      "title": "ADR 0001: Organization context repository",
+      "part": "decisions",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-decisions-adr-0001-organization-context-repository-md-fc39b56cd821.html",
+      "sha256": "6936f1779c3911ffc97b39be2b01cab6c2409164e6fa21045fd78199c7f0909c",
+      "reading_group": "project",
+      "_row": "dev/decisions/adr-0001-organization-context-repository.md"
+    },
+    {
+      "path": "dev/decisions/adr-0002-agentic-context-standard.md",
+      "title": "ADR 0002: Standardized agentic-context architecture",
+      "part": "decisions",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-decisions-adr-0002-agentic-context-standard-md-d647e8ebc2b7.html",
+      "sha256": "3c4dea5635c1880eb989e9f25fac2cdfff94493a1d06e030cd220b6b217c3306",
+      "reading_group": "project",
+      "_row": "dev/decisions/adr-0002-agentic-context-standard.md"
+    },
+    {
+      "path": "dev/decisions/adr-0003-checkpoints-over-session-transcripts.md",
+      "title": "ADR 0003: Checkpoints instead of complete chat transcripts",
+      "part": "decisions",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-decisions-adr-0003-checkpoints-over-session-transcripts-md-1b6079282f6c.html",
+      "sha256": "ad73240c77a748c33c8711a399a26b5ed6668e8d7f5c0cd0422d1455aff1f0c6",
+      "reading_group": "project",
+      "_row": "dev/decisions/adr-0003-checkpoints-over-session-transcripts.md"
+    },
+    {
+      "path": "dev/decisions/adr-0004-folder-based-spatial-deliverables.md",
+      "title": "ADR-0004: Folder-based spatial deliverables with external GeoTIFF terrain",
+      "part": "decisions",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-decisions-adr-0004-folder-based-spatial-deliverables-md-d524d797f15b.html",
+      "sha256": "43090bf90ddb1166da18a535b884db18bc60bae8f19d455bd7cf0dee26a6ffe4",
+      "reading_group": "project",
+      "_row": "dev/decisions/adr-0004-folder-based-spatial-deliverables.md"
+    },
+    {
+      "path": "dev/decisions/adr-0005-analyst-staged-archive-migration.md",
+      "title": "ADR-0005: Analyst-staged FileGDB migration to the GPKG desktop standard",
+      "part": "decisions",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-decisions-adr-0005-analyst-staged-archive-migration-md-23911c635cac.html",
+      "sha256": "f1c9118ba68826c2b971cead70635dd46940c2e144634c080bbcfde62501d164",
+      "reading_group": "project",
+      "_row": "dev/decisions/adr-0005-analyst-staged-archive-migration.md"
+    },
+    {
+      "path": "dev/decisions/adr-0006-deterministic-user-tooling.md",
+      "title": "ADR-0006: Deterministic user tooling, distinct from AI-assisted development",
+      "part": "decisions",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-decisions-adr-0006-deterministic-user-tooling-md-aa4c9a61b35d.html",
+      "sha256": "373cbbb761f8d679efd2fdf4633786aa7b051f938d0bd6c494a749bbd887d9e0",
+      "reading_group": "project",
+      "_row": "dev/decisions/adr-0006-deterministic-user-tooling.md"
+    },
+    {
+      "path": "dev/decisions/adr-0007-owner-led-toolbox-redesign.md",
+      "title": "ADR-0007: Owner-led workflow and toolbox redesign",
+      "part": "decisions",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-decisions-adr-0007-owner-led-toolbox-redesign-md-39c9ee6e4d0a.html",
+      "sha256": "39066e3ec54e93d1313b5f005d86bace58c8bb470bd074b20f9817a698370d1a",
+      "reading_group": "project",
+      "_row": "dev/decisions/adr-0007-owner-led-toolbox-redesign.md"
+    },
+    {
+      "path": "dev/decisions/adr-0008-shiny-led-new-project-design.md",
+      "title": "ADR-0008: Shiny-led new-project design and staged toolbox convergence",
+      "part": "decisions",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-decisions-adr-0008-shiny-led-new-project-design-md-795cd69f7390.html",
+      "sha256": "0e744039d91e3c45be4f459711f5541bcd90e2178e02a51584b084856127cf7b",
+      "reading_group": "project",
+      "_row": "dev/decisions/adr-0008-shiny-led-new-project-design.md"
+    },
+    {
+      "path": "dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md",
+      "title": "ADR-0009: Stepwise open-source workflow migration through FG Studio",
+      "part": "decisions",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-decisions-adr-0009-stepwise-open-source-workflow-migration-md-aa7ec4e63236.html",
+      "sha256": "c3f138f7c8317c3e10a86a5ad37a8dbb1648c8afb8201913bce2248114503edc",
+      "reading_group": "project",
+      "_row": "dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md"
+    },
+    {
+      "path": "dev/decisions/template.md",
+      "title": "ADR NNNN: Title",
+      "part": "reference",
+      "role": "Template; not an accepted project decision",
+      "rendered": true,
+      "page": "artifact-dev-decisions-template-md-6fa85850446a.html",
+      "sha256": "0255cf47912f1ede8e9721cf9ec07cea806d6c42ba7977a9c30d54a755871dd5",
+      "reading_group": "mixed",
+      "_row": "dev/decisions/template.md"
+    },
+    {
+      "path": "dev/features/README.md",
+      "title": "features artifact conventions",
+      "part": "intent",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-features-readme-md-45d4670c379d.html",
+      "sha256": "b3c7c3ff8fbabeae95961b130a03b38aeacdc45baa74ed92d1c00b0fa0889f6a",
+      "reading_group": "mixed",
+      "_row": "dev/features/README.md"
+    },
+    {
+      "path": "dev/features/r-package-distribution.md",
+      "title": "FG R package distribution for analyst workstations",
+      "part": "intent",
+      "role": "Accepted agreement; member implementation and qualification remain pending",
+      "rendered": true,
+      "page": "artifact-dev-features-r-package-distribution-md-b40e3163fee5.html",
+      "sha256": "b97344841057374ef73789842a954d60e062213bf63725fef0ddf56cacc23640",
+      "reading_group": "project",
+      "_row": "dev/features/r-package-distribution.md"
+    },
+    {
+      "path": "dev/features/shiny-l1-backward-trace.md",
+      "title": "Shiny to L1 Report: backward dependency trace",
+      "part": "verification",
+      "role": "Historical source inspection dated 2026-09-14; revalidate against current members",
+      "rendered": true,
+      "page": "artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40.html",
+      "sha256": "7ba0c4d382a690beff35197bba8305d7cca9662ce94374d4dd1435c43194a12c",
+      "reading_group": "project",
+      "_row": "dev/features/shiny-l1-backward-trace.md"
+    },
+    {
+      "path": "dev/features/toolbox-redesign-charrette.md",
+      "title": "Early-workflow toolbox design charrette",
+      "part": "intent",
+      "role": "Accepted design principles; initial discussion is historical; follow current member plans",
+      "rendered": true,
+      "page": "artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3.html",
+      "sha256": "79eb3b642a62b9e1a1dadbdc0f749af0f0d6bad99f3998e8fdb9effd4745ee63",
+      "reading_group": "project",
+      "_row": "dev/features/toolbox-redesign-charrette.md"
+    },
+    {
+      "path": "dev/goals/README.md",
+      "title": "goals artifact conventions",
+      "part": "intent",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-goals-readme-md-5c92c8f0c939.html",
+      "sha256": "c3ce4c91939cfa2064e651aa1e444628c074fcd196e76cdd679b4984c1fac2a2",
+      "reading_group": "mixed",
+      "_row": "dev/goals/README.md"
+    },
+    {
+      "path": "dev/goals/project-goals.md",
+      "title": "Project goals",
+      "part": "intent",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-goals-project-goals-md-ded30fb24300.html",
+      "sha256": "42e5afd3ce6738a07401713fc959334207735db89ff570b7957c05ec872949df",
+      "reading_group": "project",
+      "_row": "dev/goals/project-goals.md"
+    },
+    {
+      "path": "dev/governance/README.md",
+      "title": "governance artifact conventions",
+      "part": "governance",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-governance-readme-md-9459f8a4e75b.html",
+      "sha256": "54efa7254e2207baad78b7ebc4d5c596d18b088b18ba11498f041e1ab6c0334b",
+      "reading_group": "mixed",
+      "_row": "dev/governance/README.md"
+    },
+    {
+      "path": "dev/governance/adoption-policy.md",
+      "title": "Adoption policy",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-governance-adoption-policy-md-0d531f4c278b.html",
+      "sha256": "6a7731e693a85842b4938062d4fb370637c946d3c0614f114d84be316b776d56",
+      "reading_group": "project",
+      "_row": "dev/governance/adoption-policy.md"
+    },
+    {
+      "path": "dev/governance/artifact-lifecycle.md",
+      "title": "Artifact lifecycle",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-governance-artifact-lifecycle-md-edba5d2742e2.html",
+      "sha256": "8f1e4286dd3d802654495ab4f9902735e928d5a254c589e415728383b85ae71e",
+      "reading_group": "mixed",
+      "_row": "dev/governance/artifact-lifecycle.md"
+    },
+    {
+      "path": "dev/governance/artifact-standard.md",
+      "title": "Artifact standard",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-governance-artifact-standard-md-07329c290db3.html",
+      "sha256": "02cbe979ed83c52709c9efd05f8cfb8cf57fd1f1ee67575b04e907f7042db6cb",
+      "reading_group": "project",
+      "_row": "dev/governance/artifact-standard.md"
+    },
+    {
+      "path": "dev/schemas/README.md",
+      "title": "schemas artifact conventions",
+      "part": "architecture",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-schemas-readme-md-443593e1f6cc.html",
+      "sha256": "159be02d5dcbd8cd900f5751db82f7ee98f63ef7371b01ac5633614907ca0658",
+      "reading_group": "mixed",
+      "_row": "dev/schemas/README.md"
+    },
+    {
+      "path": "dev/schemas/checkpoint.md",
+      "title": "Checkpoint schema",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-schemas-checkpoint-md-121f6ecbca53.html",
+      "sha256": "9b5ce7b6e5a4a7acced550a410b65014117181a72a60186fac4a34a35b3f15b4",
+      "reading_group": "mixed",
+      "_row": "dev/schemas/checkpoint.md"
+    },
+    {
+      "path": "dev/schemas/repository-catalog.md",
+      "title": "Repository catalog schema",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-schemas-repository-catalog-md-7ccd60a0f2d8.html",
+      "sha256": "82aebb10db4585d16bc25261015cde92fffcbf658134319601fbaa5529d30e06",
+      "reading_group": "project",
+      "_row": "dev/schemas/repository-catalog.md"
+    },
+    {
+      "path": "dev/scripts/README.md",
+      "title": "scripts artifact conventions",
+      "part": "reference",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-scripts-readme-md-8a962f64929a.html",
+      "sha256": "62f52fe46c1bfbea8b687c5851ddaf9dc81850031bfa030b3430106851faa151",
+      "reading_group": "mixed",
+      "_row": "dev/scripts/README.md"
+    },
+    {
+      "path": "dev/workflows/README.md",
+      "title": "workflows artifact conventions",
+      "part": "governance",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-workflows-readme-md-2d675b8734f3.html",
+      "sha256": "6575f02d0fd3f810ac088ba4900c32d5d4daccd52ea70dadf6bcb95d5e5a96e5",
+      "reading_group": "mixed",
+      "_row": "dev/workflows/README.md"
+    },
+    {
+      "path": "dev/workflows/adopt-agentic-context.md",
+      "title": "Adopt agentic context",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-adopt-agentic-context-md-b58bdb541c6c.html",
+      "sha256": "97d179de32363703ae0f99bd40722d6c60ca5ba33d22536969e261916f99c771",
+      "reading_group": "project",
+      "_row": "dev/workflows/adopt-agentic-context.md"
+    },
+    {
+      "path": "dev/workflows/complete-development-task.md",
+      "title": "Complete a development task",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-complete-development-task-md-7ca505f3f194.html",
+      "sha256": "318b92e9aee36fcad8b541bc921b5154bdb2324116c20472c4699e2edbea49d0",
+      "reading_group": "mixed",
+      "_row": "dev/workflows/complete-development-task.md"
+    },
+    {
+      "path": "dev/workflows/conversational-onboarding.md",
+      "title": "Document requirements through conversation before implementation",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-conversational-onboarding-md-f30e3fe77e05.html",
+      "sha256": "90de9469586a688a43ca52e7f7853f5ecd9db551a867e6ea5b2061e4dcf7363f",
+      "reading_group": "framework",
+      "_row": "dev/workflows/conversational-onboarding.md"
+    },
+    {
+      "path": "dev/workflows/cross-repository-change.md",
+      "title": "Cross-repository change",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-cross-repository-change-md-5bfc735016f7.html",
+      "sha256": "a86e000fc5b9bc812e98953414d18fbe6dc40ddba048d64bf3dabf50b32f83c2",
+      "reading_group": "project",
+      "_row": "dev/workflows/cross-repository-change.md"
+    },
+    {
+      "path": "dev/workflows/maintain-specification-consistency.md",
+      "title": "Consolidate decisions and keep the specification consistent",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-maintain-specification-consistency-md-b27daf0db3e7.html",
+      "sha256": "13f0b8fe4e4306adc29f2fea9cfb87b4822275589c1c40e4387862ce8efda3db",
+      "reading_group": "framework",
+      "_row": "dev/workflows/maintain-specification-consistency.md"
+    },
+    {
+      "path": "dev/workflows/review-context-health.md",
+      "title": "Review context health",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-review-context-health-md-d902bf265556.html",
+      "sha256": "f4389cc17a1a223effef213ab40360d68120391a5f5ef6000f4faf4a55ff226e",
+      "reading_group": "project",
+      "_row": "dev/workflows/review-context-health.md"
+    },
+    {
+      "path": "dev/workflows/update-agentic-context.md",
+      "title": "Update an existing reproducibleai scaffold",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-update-agentic-context-md-3f01b13bf438.html",
+      "sha256": "327c8d687af8f5fe3d5ba3e0d18cd007e392088607a73e07f4e99153fb448d17",
+      "reading_group": "framework",
+      "_row": "dev/workflows/update-agentic-context.md"
+    }
+  ],
+  "external_links": "Not fetched or validated; local references bundled as exact snapshots",
+  "presentation_schema": 3,
+  "source_provenance": {
+    "AGENTS.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "framework_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/agentic-context.yml": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/architecture/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/architecture/agentic-context-model.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/architecture/authority-model.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/architecture/capability-ownership.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/architecture/dependency-map.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/architecture/system-overview.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/checkpoints/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/checkpoints/archive/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/checkpoints/current/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/checkpoints/current/r-package-distribution-rollout.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/checkpoints/template.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/decisions/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/decisions/adr-0001-organization-context-repository.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/decisions/adr-0002-agentic-context-standard.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/decisions/adr-0003-checkpoints-over-session-transcripts.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/decisions/adr-0004-folder-based-spatial-deliverables.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/decisions/adr-0005-analyst-staged-archive-migration.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/decisions/adr-0006-deterministic-user-tooling.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/decisions/adr-0007-owner-led-toolbox-redesign.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/decisions/adr-0008-shiny-led-new-project-design.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/decisions/template.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/features/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/features/r-package-distribution.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/features/shiny-l1-backward-trace.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/features/toolbox-redesign-charrette.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/goals/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/goals/project-goals.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/governance/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/governance/adoption-policy.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/governance/artifact-lifecycle.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/governance/artifact-standard.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/schemas/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/schemas/checkpoint.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/schemas/repository-catalog.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/scripts/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/adopt-agentic-context.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/workflows/complete-development-task.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "framework_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/conversational-onboarding.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "framework_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/cross-repository-change.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/workflows/maintain-specification-consistency.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "framework_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/review-context-health.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/workflows/update-agentic-context.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "framework_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    }
+  },
+  "navigation": {
+    "groups": [
+      "mixed",
+      "mixed",
+      "project",
+      "mixed",
+      "project",
+      "project",
+      "project",
+      "project",
+      "project",
+      "mixed",
+      "mixed",
+      "mixed",
+      "project",
+      "mixed",
+      "mixed",
+      "project",
+      "project",
+      "project",
+      "project",
+      "project",
+      "project",
+      "project",
+      "project",
+      "project",
+      "mixed",
+      "mixed",
+      "project",
+      "project",
+      "project",
+      "mixed",
+      "project",
+      "mixed",
+      "project",
+      "mixed",
+      "project",
+      "mixed",
+      "mixed",
+      "project",
+      "mixed",
+      "mixed",
+      "project",
+      "mixed",
+      "framework",
+      "project",
+      "framework",
+      "project",
+      "framework"
+    ],
+    "ordered": {
+      "intent": [
+        27,
+        29,
+        31,
+        30,
+        26
+      ],
+      "architecture": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        38,
+        4,
+        36,
+        37
+      ],
+      "decisions": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        15
+      ],
+      "governance": [
+        33,
+        35,
+        41,
+        44,
+        46,
+        1,
+        32,
+        34,
+        40,
+        42,
+        43,
+        45,
+        47
+      ],
+      "verification": 28,
+      "continuity": [
+        13,
+        10,
+        11,
+        12
+      ],
+      "reference": [
+        14,
+        25,
+        39
+      ]
+    },
+    "chapters": [
+      "index.qmd",
+      "review.qmd",
+      "artifact-dev-readme-md-e14025c0fa40.qmd",
+      {
+        "part": "part-intent.qmd",
+        "chapters": [
+          "artifact-dev-features-r-package-distribution-md-b40e3163fee5.qmd",
+          "artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3.qmd",
+          "artifact-dev-goals-project-goals-md-ded30fb24300.qmd",
+          "artifact-dev-goals-readme-md-5c92c8f0c939.qmd",
+          "artifact-dev-features-readme-md-45d4670c379d.qmd"
+        ]
+      },
+      {
+        "part": "part-architecture.qmd",
+        "chapters": [
+          "artifact-dev-agentic-context-yml-d4d514f37240.qmd",
+          "artifact-dev-architecture-agentic-context-model-md-08ae2cc0a2e8.qmd",
+          "artifact-dev-architecture-authority-model-md-8955f56b187d.qmd",
+          "artifact-dev-architecture-capability-ownership-md-6ce4dfde6501.qmd",
+          "artifact-dev-architecture-dependency-map-md-e4e8fdeaadc7.qmd",
+          "artifact-dev-architecture-system-overview-md-734870580db3.qmd",
+          "artifact-dev-schemas-repository-catalog-md-7ccd60a0f2d8.qmd",
+          "artifact-dev-architecture-readme-md-231d927c71d3.qmd",
+          "artifact-dev-schemas-readme-md-443593e1f6cc.qmd",
+          "artifact-dev-schemas-checkpoint-md-121f6ecbca53.qmd"
+        ]
+      },
+      {
+        "part": "part-decisions.qmd",
+        "chapters": [
+          "artifact-dev-decisions-adr-0001-organization-context-repository-md-fc39b56cd821.qmd",
+          "artifact-dev-decisions-adr-0002-agentic-context-standard-md-d647e8ebc2b7.qmd",
+          "artifact-dev-decisions-adr-0003-checkpoints-over-session-transcripts-md-1b6079282f6c.qmd",
+          "artifact-dev-decisions-adr-0004-folder-based-spatial-deliverables-md-d524d797f15b.qmd",
+          "artifact-dev-decisions-adr-0005-analyst-staged-archive-migration-md-23911c635cac.qmd",
+          "artifact-dev-decisions-adr-0006-deterministic-user-tooling-md-aa4c9a61b35d.qmd",
+          "artifact-dev-decisions-adr-0007-owner-led-toolbox-redesign-md-39c9ee6e4d0a.qmd",
+          "artifact-dev-decisions-adr-0008-shiny-led-new-project-design-md-795cd69f7390.qmd",
+          "artifact-dev-decisions-adr-0009-stepwise-open-source-workflow-migration-md-aa7ec4e63236.qmd",
+          "artifact-dev-decisions-readme-md-7b9b778edd39.qmd"
+        ]
+      },
+      {
+        "part": "part-governance.qmd",
+        "chapters": [
+          "artifact-dev-governance-adoption-policy-md-0d531f4c278b.qmd",
+          "artifact-dev-governance-artifact-standard-md-07329c290db3.qmd",
+          "artifact-dev-workflows-adopt-agentic-context-md-b58bdb541c6c.qmd",
+          "artifact-dev-workflows-cross-repository-change-md-5bfc735016f7.qmd",
+          "artifact-dev-workflows-review-context-health-md-d902bf265556.qmd",
+          "artifact-agents-md-a54ff182c7e8.qmd",
+          "artifact-dev-governance-readme-md-9459f8a4e75b.qmd",
+          "artifact-dev-governance-artifact-lifecycle-md-edba5d2742e2.qmd",
+          "artifact-dev-workflows-readme-md-2d675b8734f3.qmd",
+          "artifact-dev-workflows-complete-development-task-md-7ca505f3f194.qmd",
+          "artifact-dev-workflows-conversational-onboarding-md-f30e3fe77e05.qmd",
+          "artifact-dev-workflows-maintain-specification-consistency-md-b27daf0db3e7.qmd",
+          "artifact-dev-workflows-update-agentic-context-md-3f01b13bf438.qmd"
+        ]
+      },
+      {
+        "part": "part-verification.qmd",
+        "chapters": [
+          "artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40.qmd"
+        ]
+      },
+      {
+        "part": "part-continuity.qmd",
+        "chapters": [
+          "artifact-dev-checkpoints-current-r-package-distribution-rollout-md-c6324dc13c3c.qmd",
+          "artifact-dev-checkpoints-readme-md-15edbe0b5757.qmd",
+          "artifact-dev-checkpoints-archive-readme-md-e71897fa1783.qmd",
+          "artifact-dev-checkpoints-current-readme-md-0ba8fcb98135.qmd"
+        ]
+      },
+      {
+        "part": "part-reference.qmd",
+        "chapters": [
+          "artifact-dev-checkpoints-template-md-ce7760ab80c5.qmd",
+          "artifact-dev-decisions-template-md-6fa85850446a.qmd",
+          "artifact-dev-scripts-readme-md-8a962f64929a.qmd"
+        ]
+      },
+      "catalogue.qmd"
+    ],
+    "contents": [
+      {
+        "section": "Start here",
+        "contents": [
+          "index.qmd",
+          "review.qmd",
+          "artifact-dev-readme-md-e14025c0fa40.qmd"
+        ]
+      },
+      {
+        "section": "Specification",
+        "contents": [
+          {
+            "section": "Purpose & requirements",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-intent.qmd"
+              },
+              {
+                "section": "Project documents",
+                "contents": [
+                  "artifact-dev-features-r-package-distribution-md-b40e3163fee5.qmd",
+                  "artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3.qmd",
+                  "artifact-dev-goals-project-goals-md-ded30fb24300.qmd"
+                ]
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-dev-goals-readme-md-5c92c8f0c939.qmd",
+                  "artifact-dev-features-readme-md-45d4670c379d.qmd"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "Architecture & contracts",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-architecture.qmd"
+              },
+              {
+                "section": "Project documents",
+                "contents": [
+                  "artifact-dev-agentic-context-yml-d4d514f37240.qmd",
+                  "artifact-dev-architecture-agentic-context-model-md-08ae2cc0a2e8.qmd",
+                  "artifact-dev-architecture-authority-model-md-8955f56b187d.qmd",
+                  "artifact-dev-architecture-capability-ownership-md-6ce4dfde6501.qmd",
+                  "artifact-dev-architecture-dependency-map-md-e4e8fdeaadc7.qmd",
+                  "artifact-dev-architecture-system-overview-md-734870580db3.qmd",
+                  "artifact-dev-schemas-repository-catalog-md-7ccd60a0f2d8.qmd"
+                ]
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-dev-architecture-readme-md-231d927c71d3.qmd",
+                  "artifact-dev-schemas-readme-md-443593e1f6cc.qmd",
+                  "artifact-dev-schemas-checkpoint-md-121f6ecbca53.qmd"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "Decisions & rationale",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-decisions.qmd"
+              },
+              {
+                "section": "Project documents",
+                "contents": [
+                  "artifact-dev-decisions-adr-0001-organization-context-repository-md-fc39b56cd821.qmd",
+                  "artifact-dev-decisions-adr-0002-agentic-context-standard-md-d647e8ebc2b7.qmd",
+                  "artifact-dev-decisions-adr-0003-checkpoints-over-session-transcripts-md-1b6079282f6c.qmd",
+                  "artifact-dev-decisions-adr-0004-folder-based-spatial-deliverables-md-d524d797f15b.qmd",
+                  "artifact-dev-decisions-adr-0005-analyst-staged-archive-migration-md-23911c635cac.qmd",
+                  "artifact-dev-decisions-adr-0006-deterministic-user-tooling-md-aa4c9a61b35d.qmd",
+                  "artifact-dev-decisions-adr-0007-owner-led-toolbox-redesign-md-39c9ee6e4d0a.qmd",
+                  "artifact-dev-decisions-adr-0008-shiny-led-new-project-design-md-795cd69f7390.qmd",
+                  "artifact-dev-decisions-adr-0009-stepwise-open-source-workflow-migration-md-aa7ec4e63236.qmd"
+                ]
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-dev-decisions-readme-md-7b9b778edd39.qmd"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "Governance & workflows",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-governance.qmd"
+              },
+              {
+                "section": "Project documents",
+                "contents": [
+                  "artifact-dev-governance-adoption-policy-md-0d531f4c278b.qmd",
+                  "artifact-dev-governance-artifact-standard-md-07329c290db3.qmd",
+                  "artifact-dev-workflows-adopt-agentic-context-md-b58bdb541c6c.qmd",
+                  "artifact-dev-workflows-cross-repository-change-md-5bfc735016f7.qmd",
+                  "artifact-dev-workflows-review-context-health-md-d902bf265556.qmd"
+                ]
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-agents-md-a54ff182c7e8.qmd",
+                  "artifact-dev-governance-readme-md-9459f8a4e75b.qmd",
+                  "artifact-dev-governance-artifact-lifecycle-md-edba5d2742e2.qmd",
+                  "artifact-dev-workflows-readme-md-2d675b8734f3.qmd",
+                  "artifact-dev-workflows-complete-development-task-md-7ca505f3f194.qmd"
+                ]
+              },
+              {
+                "section": "Framework",
+                "contents": [
+                  "artifact-dev-workflows-conversational-onboarding-md-f30e3fe77e05.qmd",
+                  "artifact-dev-workflows-maintain-specification-consistency-md-b27daf0db3e7.qmd",
+                  "artifact-dev-workflows-update-agentic-context-md-3f01b13bf438.qmd"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "Verification & evidence",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-verification.qmd"
+              },
+              {
+                "section": "Project documents",
+                "contents": [
+                  "artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40.qmd"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "Reference",
+        "contents": [
+          {
+            "section": "Work in progress",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-continuity.qmd"
+              },
+              {
+                "section": "Project documents",
+                "contents": [
+                  "artifact-dev-checkpoints-current-r-package-distribution-rollout-md-c6324dc13c3c.qmd"
+                ]
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-dev-checkpoints-readme-md-15edbe0b5757.qmd",
+                  "artifact-dev-checkpoints-archive-readme-md-e71897fa1783.qmd",
+                  "artifact-dev-checkpoints-current-readme-md-0ba8fcb98135.qmd"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "Templates & tools",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-reference.qmd"
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-dev-checkpoints-template-md-ce7760ab80c5.qmd",
+                  "artifact-dev-decisions-template-md-6fa85850446a.qmd",
+                  "artifact-dev-scripts-readme-md-8a962f64929a.qmd"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Find",
+        "href": "catalogue.qmd"
+      }
+    ]
+  },
+  "package_site": {},
+  "references": [
+    {
+      "id": "external-artifact-dev-architecture-dependency-map-md-e4e8fdeaadc7-1",
+      "key": "dev/architecture/dependency-map.md::../../../FGDB/dev/schemas/legacy-derived-feature-compatibility.md",
+      "kind": "external",
+      "locator": "../../../FGDB/dev/schemas/legacy-derived-feature-compatibility.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-architecture-system-overview-md-734870580db3-1",
+      "key": "dev/architecture/system-overview.md::../../../fgstudio/dev/goals/project-plan.md",
+      "kind": "external",
+      "locator": "../../../fgstudio/dev/goals/project-plan.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-architecture-system-overview-md-734870580db3-2",
+      "key": "dev/architecture/system-overview.md::../../../fgstudio/dev/architecture/design.md",
+      "kind": "external",
+      "locator": "../../../fgstudio/dev/architecture/design.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "kind": "source",
+      "locator": "",
+      "path": "repositories.yml"
+    },
+    {
+      "id": "external-artifact-dev-architecture-system-overview-md-734870580db3-4",
+      "key": "dev/architecture/system-overview.md::../../../FGDB/dev/schemas/legacy-derived-feature-compatibility.md",
+      "kind": "external",
+      "locator": "../../../FGDB/dev/schemas/legacy-derived-feature-compatibility.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-architecture-system-overview-md-734870580db3-5",
+      "key": "dev/architecture/system-overview.md::../../../FGDB/dev/goals/initiative-brief.md",
+      "kind": "external",
+      "locator": "../../../FGDB/dev/goals/initiative-brief.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-architecture-system-overview-md-734870580db3-6",
+      "key": "dev/architecture/system-overview.md::../../../fluvgeo/dev/goals/reporting-intent.md",
+      "kind": "external",
+      "locator": "../../../fluvgeo/dev/goals/reporting-intent.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-architecture-system-overview-md-734870580db3-7",
+      "key": "dev/architecture/system-overview.md::../../../FGDB/dev/experiments/geopackage-raster/FINAL-FINDINGS.md",
+      "kind": "external",
+      "locator": "../../../FGDB/dev/experiments/geopackage-raster/FINAL-FINDINGS.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-architecture-system-overview-md-734870580db3-8",
+      "key": "dev/architecture/system-overview.md::../../../fg-qgis-toolbox/dev/features/qgis-provider-qualification.md",
+      "kind": "external",
+      "locator": "../../../fg-qgis-toolbox/dev/features/qgis-provider-qualification.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-architecture-system-overview-md-734870580db3-9",
+      "key": "dev/architecture/system-overview.md::../../../fg-qgis-toolbox/dev/goals/project-plan.md",
+      "kind": "external",
+      "locator": "../../../fg-qgis-toolbox/dev/goals/project-plan.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-checkpoints-current-r-package-distribution-rollout-md-c6324dc13c3c-1",
+      "key": "dev/checkpoints/current/r-package-distribution-rollout.md::../../../../FluvialGeomorph-toolbox/dev/features/windows-binary-installation.md",
+      "kind": "external",
+      "locator": "../../../../FluvialGeomorph-toolbox/dev/features/windows-binary-installation.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-checkpoints-current-r-package-distribution-rollout-md-c6324dc13c3c-2",
+      "key": "dev/checkpoints/current/r-package-distribution-rollout.md::../../../../FluvialGeomorph-toolbox/dev/features/windows-binary-installation.md",
+      "kind": "external",
+      "locator": "../../../../FluvialGeomorph-toolbox/dev/features/windows-binary-installation.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-checkpoints-current-r-package-distribution-rollout-md-c6324dc13c3c-3",
+      "key": "dev/checkpoints/current/r-package-distribution-rollout.md::../../../../FluvialGeomorph-toolbox/dev/workflows/windows-binary-release-plan.md",
+      "kind": "external",
+      "locator": "../../../../FluvialGeomorph-toolbox/dev/workflows/windows-binary-release-plan.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-decisions-adr-0004-folder-based-spatial-deliverables-md-d524d797f15b-1",
+      "key": "dev/decisions/adr-0004-folder-based-spatial-deliverables.md::../../../FGDB/dev/experiments/geopackage-raster/FINAL-FINDINGS.md",
+      "kind": "external",
+      "locator": "../../../FGDB/dev/experiments/geopackage-raster/FINAL-FINDINGS.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-decisions-adr-0004-folder-based-spatial-deliverables-md-d524d797f15b-2",
+      "key": "dev/decisions/adr-0004-folder-based-spatial-deliverables.md::../../../FGDB/dev/schemas/local-project-folder-requirements.md",
+      "kind": "external",
+      "locator": "../../../FGDB/dev/schemas/local-project-folder-requirements.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-decisions-adr-0005-analyst-staged-archive-migration-md-23911c635cac-1",
+      "key": "dev/decisions/adr-0005-analyst-staged-archive-migration.md::../../../FGDB/dev/decisions/adr-0024-geopackage-local-standard-and-archive-reconstruction.md",
+      "kind": "external",
+      "locator": "../../../FGDB/dev/decisions/adr-0024-geopackage-local-standard-and-archive-reconstruction.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-decisions-adr-0009-stepwise-open-source-workflow-migration-md-aa7ec4e63236-1",
+      "key": "dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md::../../../fgstudio/dev/goals/project-plan.md",
+      "kind": "external",
+      "locator": "../../../fgstudio/dev/goals/project-plan.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-r-package-distribution-md-b40e3163fee5-1",
+      "key": "dev/features/r-package-distribution.md::../../../RegionalCurve/dev/workflows/r-package-development.md",
+      "kind": "external",
+      "locator": "../../../RegionalCurve/dev/workflows/r-package-development.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-r-package-distribution-md-b40e3163fee5-2",
+      "key": "dev/features/r-package-distribution.md::../../../fluvgeo/dev/workflows/r-package-development.md",
+      "kind": "external",
+      "locator": "../../../fluvgeo/dev/workflows/r-package-development.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-r-package-distribution-md-b40e3163fee5-3",
+      "key": "dev/features/r-package-distribution.md::../../../FluvialGeomorph-toolbox/dev/features/windows-binary-installation.md",
+      "kind": "external",
+      "locator": "../../../FluvialGeomorph-toolbox/dev/features/windows-binary-installation.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-1",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fgstudio/dev/goals/project-plan.md",
+      "kind": "external",
+      "locator": "../../../fgstudio/dev/goals/project-plan.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-2",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/level_1_report.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/level_1_report.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-3",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/level_1_report_b.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/level_1_report_b.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-4",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/inst/reports/level_1_report.Rmd",
+      "kind": "external",
+      "locator": "../../../fluvgeo/inst/reports/level_1_report.Rmd",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-5",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/cross_section_dimensions_L1.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/cross_section_dimensions_L1.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-6",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/slope_sinuosity.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/slope_sinuosity.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-7",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/cross_section.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/cross_section.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-8",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/flowline_points.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/flowline_points.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-9",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/cross_section_points.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/cross_section_points.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-10",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../ohwm2/R/app_ui.R",
+      "kind": "external",
+      "locator": "../../../ohwm2/R/app_ui.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-11",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../ohwm2/R/app_server.R",
+      "kind": "external",
+      "locator": "../../../ohwm2/R/app_server.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-12",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/get_dem.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/get_dem.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-13",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/fc2sf.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/fc2sf.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-14",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/check_cross_section.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/check_cross_section.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-shiny-l1-backward-trace-md-07efd1603c40-15",
+      "key": "dev/features/shiny-l1-backward-trace.md::../../../fluvgeo/R/start_study_context.R",
+      "kind": "external",
+      "locator": "../../../fluvgeo/R/start_study_context.R",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-1",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../fgstudio/dev/goals/project-plan.md",
+      "kind": "external",
+      "locator": "../../../fgstudio/dev/goals/project-plan.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-2",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../fgstudio/dev/features/study-area-draft.md",
+      "kind": "external",
+      "locator": "../../../fgstudio/dev/features/study-area-draft.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-3",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../fgstudio/dev/decisions/adr-0002-geospatial-tools-and-boundary-inputs.md",
+      "kind": "external",
+      "locator": "../../../fgstudio/dev/decisions/adr-0002-geospatial-tools-and-boundary-inputs.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-4",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../FG-User-Manual/Level-1.qmd",
+      "kind": "external",
+      "locator": "../../../FG-User-Manual/Level-1.qmd",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-5",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../FG-Tech-Manual/Level-1.qmd",
+      "kind": "external",
+      "locator": "../../../FG-Tech-Manual/Level-1.qmd",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-6",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../FG-Tech-Manual/Toolbox.qmd",
+      "kind": "external",
+      "locator": "../../../FG-Tech-Manual/Toolbox.qmd",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-7",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../FluvialGeomorph-toolbox/tools/_02_HydroDEM.py",
+      "kind": "external",
+      "locator": "../../../FluvialGeomorph-toolbox/tools/_02_HydroDEM.py",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-8",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../FluvialGeomorph-toolbox/tools/_03_ContributingArea.py",
+      "kind": "external",
+      "locator": "../../../FluvialGeomorph-toolbox/tools/_03_ContributingArea.py",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-9",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../FluvialGeomorph-toolbox/tools/_04_StreamNetwork.py",
+      "kind": "external",
+      "locator": "../../../FluvialGeomorph-toolbox/tools/_04_StreamNetwork.py",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    },
+    {
+      "id": "external-artifact-dev-features-toolbox-redesign-charrette-md-52dab7be4ff3-10",
+      "key": "dev/features/toolbox-redesign-charrette.md::../../../fluvgeo/dev/features/terrain-clipping.md",
+      "kind": "external",
+      "locator": "../../../fluvgeo/dev/features/terrain-clipping.md",
+      "note": "Outside this repository. The path is not traversed, copied, or validated. This relationship does not create a build or freshness dependency."
+    }
+  ],
+  "presentation_assessments": [
+    {
+      "path": "AGENTS.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/agentic-context.yml",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/architecture/agentic-context-model.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/architecture/authority-model.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/architecture/capability-ownership.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/architecture/dependency-map.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/architecture/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/architecture/system-overview.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/checkpoints/archive/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/checkpoints/current/r-package-distribution-rollout.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/checkpoints/current/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/checkpoints/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/checkpoints/template.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/decisions/adr-0001-organization-context-repository.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/decisions/adr-0002-agentic-context-standard.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/decisions/adr-0003-checkpoints-over-session-transcripts.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/decisions/adr-0004-folder-based-spatial-deliverables.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/decisions/adr-0005-analyst-staged-archive-migration.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/decisions/adr-0006-deterministic-user-tooling.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/decisions/adr-0007-owner-led-toolbox-redesign.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/decisions/adr-0008-shiny-led-new-project-design.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/decisions/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/decisions/template.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/features/r-package-distribution.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/features/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/features/shiny-l1-backward-trace.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/features/toolbox-redesign-charrette.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/goals/project-goals.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/goals/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/governance/adoption-policy.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/governance/artifact-lifecycle.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/governance/artifact-standard.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/governance/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/schemas/checkpoint.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/schemas/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/schemas/repository-catalog.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/scripts/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/workflows/adopt-agentic-context.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/workflows/complete-development-task.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/workflows/conversational-onboarding.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/workflows/cross-repository-change.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/workflows/maintain-specification-consistency.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/workflows/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/workflows/review-context-health.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/workflows/update-agentic-context.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    }
+  ]
+}

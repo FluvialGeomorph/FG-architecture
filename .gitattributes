@@ -1,0 +1,7 @@
+# Stable source bytes and exact generated-book bytes across Git checkouts.
+/AGENTS.md text eol=lf
+/README.md text eol=lf
+/repositories.yml text eol=lf
+/dev/** text eol=lf
+/spec-book/** text eol=lf
+/docs/** -text

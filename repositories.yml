@@ -1,3 +1,5 @@
+# Roles/relationships reviewed 2026-12-22 from member metadata and documentation;
+# this is not release or runtime qualification.
 schema_version: "0.1"
 repositories:
   - name: FG-architecture
@@ -91,7 +93,7 @@ repositories:
         - _quarto.yml
         - SoftwareRequirements.qmd
     open_questions:
-      - Correct the README description if the user manual, rather than technical methods, is intended to be authoritative.
+      - The README Description still calls this the technical manual; correct that wording in the owning repository without changing its established user-procedure role.
 
   - name: fluvgeo
     github_url: https://github.com/FluvialGeomorph/fluvgeo
@@ -107,6 +109,8 @@ repositories:
     downstream_consumers:
       - FluvialGeomorph-toolbox
       - ohwm2
+      - fgstudio
+      - fg-qgis-toolbox
       - FG-Tech-Manual
     publication_or_deployment_target: GitHub releases/source installation and pkgdown at https://fluvialgeomorph.github.io/fluvgeo/
     authoritative_capabilities:
@@ -139,6 +143,9 @@ repositories:
     upstream_dependencies: []
     downstream_consumers:
       - fluvgeo
+      - FGDB
+      - fg-qgis-toolbox
+      - FluvialGeomorph-toolbox optional developer tests
     publication_or_deployment_target: GitHub releases/source installation
     authoritative_capabilities:
       - Packaged fluvgeo test fixtures
@@ -196,10 +203,11 @@ repositories:
     github_url: https://github.com/FluvialGeomorph/ohwm2
     functional_role: Shiny application for remote ordinary-high-water-mark analysis
     primary_language_or_technology: R package with golem and Shiny
-    lifecycle_status: experimental
+    lifecycle_status: active
     responsibilities:
       - Provide an interactive small-site OHWM workflow
       - Orchestrate terrain acquisition, cross-section and flowline input, and result presentation
+      - Maintain the canonical shared Shiny application used by downstream customer applications
     upstream_dependencies:
       - fluvgeo
     downstream_consumers:
@@ -221,9 +229,9 @@ repositories:
         - app.R
         - dev/10_design.md
         - dev/20_testing.md
+        - Workspace repository-safety instructions identify ohwm2 as the canonical shared application
     open_questions:
       - Confirm the current production hosting target and public application URL.
-      - Confirm whether ohwm2 remains the active application or is a stabilization branch toward another canonical app.
 
   - name: RegionalCurve
     github_url: https://github.com/FluvialGeomorph/RegionalCurve
@@ -258,3 +266,105 @@ repositories:
         - FluvialGeomorph-toolbox install/FG_utils.R
     open_questions:
       - Confirm the scientific review authority for adding or revising regional relationships.
+
+  - name: fgstudio
+    github_url: https://github.com/FluvialGeomorph/fgstudio
+    functional_role: Implementation-first Shiny client for the shared open-source workflow
+    primary_language_or_technology: R package with Shiny and browser-based GIS interaction
+    lifecycle_status: active-development
+    responsibilities:
+      - Provide local-first Study Area definition and review through terrain and derived-feature workflows
+      - Prove reusable fluvgeo replacements and feed interoperability requirements back into FGDB design
+      - Own application interaction, session state and local-store integration
+    upstream_dependencies:
+      - fluvgeo
+      - FGDB contract requirements, not an implemented enterprise connection
+    downstream_consumers:
+      - FG Studio development and analyst review
+      - fluvgeo and FGDB design through implementation evidence
+    publication_or_deployment_target: R package and local-first Shiny application; enterprise or hosted deployment is not established by this catalog
+    authoritative_capabilities:
+      - FG Studio user interface, orchestration and local application persistence
+    documentation_locations:
+      - DESCRIPTION
+      - dev/goals/project-plan.md
+      - dev/architecture/design.md
+      - dev/features/
+    evidence:
+      classification: verified
+      sources:
+        - DESCRIPTION Imports and package description
+        - dev/goals/project-plan.md
+        - dev/architecture/design.md
+        - FG-architecture ADR-0009
+    open_questions:
+      - Complete shared-reference, multi-event and delivery qualification under the owning member contracts; local functionality is not production or enterprise acceptance.
+
+  - name: fg-qgis-toolbox
+    github_url: https://github.com/FluvialGeomorph/fg-qgis-toolbox
+    functional_role: Open-source desktop client for shared fluvgeo capabilities
+    primary_language_or_technology: fgqgis R package and QGIS Processing R Provider scripts
+    lifecycle_status: active-development
+    responsibilities:
+      - Expose shared fluvgeo methods through thin QGIS tools
+      - Own QGIS interaction and provider integration
+      - Qualify bounded developer workflows separately from production analyst deployment
+    upstream_dependencies:
+      - fluvgeo
+      - fluvgeodata optional test fixtures
+      - QGIS and its R Processing Provider
+      - R
+    downstream_consumers:
+      - Open-source desktop analysts and developer trials
+    publication_or_deployment_target: Development QGIS Processing tools distributed from the R package; production installer and analyst profiles remain to be qualified
+    authoritative_capabilities:
+      - QGIS client interaction and provider orchestration
+    documentation_locations:
+      - README.md
+      - DESCRIPTION
+      - dev/goals/project-plan.md
+      - dev/features/qgis-provider-qualification.md
+    evidence:
+      classification: verified
+      sources:
+        - DESCRIPTION Package fgqgis and Suggests/Remotes
+        - README.md
+        - dev/goals/project-plan.md
+        - dev/features/qgis-provider-qualification.md
+    open_questions:
+      - Qualify the future analyst installer and supported workstation environments under the shared R package distribution agreement.
+
+  - name: FGDB
+    github_url: https://github.com/FluvialGeomorph/FGDB
+    functional_role: Governed roll-up data model, delivery contracts and enterprise integration
+    primary_language_or_technology: R package, schemas and ArcGIS Enterprise design
+    lifecycle_status: active-development
+    responsibilities:
+      - Own governed identities, relationships, acceptance and enterprise loading contracts
+      - Maintain legacy producer compatibility and developing portable delivery bindings
+      - Reconcile implementation evidence from fluvgeo and FG Studio into the developing model
+    upstream_dependencies:
+      - fluvgeodata optional test fixtures
+      - FG-Tech-Manual historical requirements and data model
+      - fluvgeo and fgstudio implementation evidence, not package runtime imports
+    downstream_consumers:
+      - fluvgeo and fgstudio contract development
+      - Future governed enterprise loading and administration
+    publication_or_deployment_target: R package and maintained schemas; enterprise deployment and complete physical bindings remain separately qualified
+    authoritative_capabilities:
+      - FGDB identity, governance and enterprise data contracts
+      - Legacy-derived feature compatibility and delivery requirements
+    documentation_locations:
+      - DESCRIPTION
+      - dev/goals/initiative-brief.md
+      - dev/goals/open-development-and-enterprise-conformance.md
+      - dev/schemas/legacy-derived-feature-compatibility.md
+    evidence:
+      classification: verified
+      sources:
+        - DESCRIPTION
+        - dev/goals/initiative-brief.md
+        - dev/schemas/legacy-derived-feature-compatibility.md
+        - FG-architecture ADR-0009
+    open_questions:
+      - Complete portable physical bindings and enterprise conformance under the FGDB-owned requirements; do not infer them from application-local storage.

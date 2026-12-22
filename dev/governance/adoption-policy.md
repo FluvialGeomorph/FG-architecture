@@ -9,11 +9,20 @@ canonical standard
             -> validation and review
 ```
 
-The eventual `reproducibleai` standard may distribute general reusable scaffolding, templates, validation, and skills. `FG-architecture` owns FluvialGeomorph-specific policy and extensions. Each member repository owns its local implementation and declared adoption.
+`reproducibleai` provides reusable scaffolding, validation, migration/update
+planning and optional specification-book tooling. `FG-architecture` owns
+FluvialGeomorph-specific policy and extensions. Each member repository owns its
+local implementation and declared adoption. Installing a new package does not
+automatically update a repository's instructions or accept its requirements.
 
 Adoption is incremental. Inventory and crosswalk existing content before proposing changes. Preserve useful content and Git history where practical. Stop for human approval before applying a migration. Do not change application or package behavior unless separately authorized.
 
-Standards should be versioned before automated multi-repository rollout. This version documents the intended evolution path but does not implement an updater. Historical ADRs are not rewritten solely to match a newer template. Tools must detect and preserve local customizations; they must never overwrite them silently.
+Standards should be versioned before automated multi-repository rollout. Use
+the supported [update procedure](../workflows/update-agentic-context.md) for one
+explicitly scoped repository; this repo does not implement an organization-wide
+updater. Historical ADRs are not rewritten solely to match newer templates.
+Native update plans must preserve local customizations and unresolved choices;
+do not invent historical seed text or edit hashes to suppress findings.
 
 ## Adoption declaration
 
@@ -32,3 +41,19 @@ guides, templates and workflows. Manifest hashes describe the upstream seed,
 not a claim that these files were regenerated or are unmodified. Validation
 notices about repository-owned content are expected; preserve those differences.
 This repair changes no standard, member repository, runtime or deployment policy.
+
+### Reviewed local update, 2026-12-22
+
+The supported planner/applier from the clean local `reproducibleai`
+2026.12.11.9000 source (`abeb5fd`) updated this repository within Standard 0.1.
+The reviewed plan retained organization-owned guides and schemas, reconciled
+`AGENTS.md` and the completion workflow, added onboarding, specification
+consistency and scaffold-update workflows, and wrote schema-2 provenance.
+Historical seed bodies were unavailable; explicit retain/replace resolutions
+were used rather than inventing baselines. Expected repository-owned-content
+warnings remain meaningful, not validation failures.
+
+The optional native specification book adds a human reading interface without
+changing source authority. This local adoption does not upgrade siblings, alter
+runtime dependencies or authorize publication. See the build procedure in
+`spec-book/README.md`.

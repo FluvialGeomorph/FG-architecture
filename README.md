@@ -1,6 +1,6 @@
 # FluvialGeomorph architecture
 
-`FG-architecture` is the organization-level map and agentic-context standard for the independently versioned FluvialGeomorph repositories. Version 0.1 establishes:
+`FG-architecture` is the organization-level map and agentic-context standard for the independently versioned FluvialGeomorph repositories. Its Standard 0.1 base-profile structure maintains:
 
 - a stable, evidence-classified [repository catalog](repositories.yml);
 - the current [system overview](dev/architecture/system-overview.md), [dependency map](dev/architecture/dependency-map.md), and [capability ownership](dev/architecture/capability-ownership.md);
@@ -9,6 +9,17 @@
 - an incremental [adoption policy](dev/governance/adoption-policy.md).
 
 This repository is not a monorepo and does not replace member-repository documentation or implementation authority. Begin cross-repository work here, then inspect each repository's current instructions, Git state, code, tests, and documentation.
+
+The current catalog covers eleven core repositories, including FG Studio, the
+QGIS client and FGDB. Customer clones remain downstream applications with their
+own release/deployment authority; data folders and benchmark outputs are not
+repositories. Generic reproducibleai tooling supports development separately.
+Catalog inclusion does not declare runtime compatibility or scaffold adoption.
+
+For human review, use the locally built [specification book](docs/spec/index.html).
+Its [configuration and build procedure](spec-book/README.md) render the maintained
+source documents with navigation, source provenance and an artifact finder.
+The Markdown sources remain authoritative; a local build is not publication.
 
 For the current terrain/reporting and open-source migration work, start with
 [the project-level orientation](dev/architecture/system-overview.md#open-source-migration-why-the-pieces-fit-together).
@@ -20,6 +31,15 @@ The accepted [open-source storage decision](dev/decisions/adr-0004-folder-based-
 reaffirmed after cross-client testing on 2026-09-08, uses Reach–Survey–Event
 folders with GeoPackage vectors/tables, GeoTIFF terrain and linked metadata.
 This is a migration design, not a replacement of deployed ArcGIS procedures.
+
+For the accepted Windows analyst-installation policy, see the
+[R package distribution agreement](dev/features/r-package-distribution.md) and
+its [rollout checkpoint](dev/checkpoints/current/r-package-distribution-rollout.md).
+For the migration cadence beyond the initial design charrette, see
+[ADR-0009](dev/decisions/adr-0009-stepwise-open-source-workflow-migration.md) and
+the member plans linked from the overview. The
+[decision index](dev/decisions/README.md) separates historical decisions from
+current implementation status.
 
 ## Evidence labels
 
